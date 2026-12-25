@@ -1,0 +1,4465 @@
+{
+ "version": "iq6-2025.1",
+ "edition": "2024–2025",
+ "subjects": [
+  {
+   "id": "med",
+   "en": "Internal Medicine",
+   "ar": "الباطنية",
+   "source": "Medicine BluePrint 2025.pdf",
+   "pages": 4,
+   "printed": "2024–2025",
+   "examItems": null,
+   "branches": [],
+   "groups": [
+    {
+     "id": "cvs",
+     "branch": null,
+     "en": "Cardiovascular",
+     "ar": "القلب والأوعية",
+     "original": "Cardiovas. (CVS)",
+     "page": 1,
+     "rows": [
+      {
+       "id": "med.cvs.1",
+       "no": 1,
+       "page": 1,
+       "original": "Cardiac arrest & cardiopulmonary resuscitation",
+       "en": "Cardiac arrest & cardiopulmonary resuscitation",
+       "ar": "توقف القلب والإنعاش القلبي الرئوي",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.cvs.2",
+       "no": 2,
+       "page": 1,
+       "original": "Hypertensive & HT Emergency , Aortic dissection",
+       "en": "Hypertension, hypertensive emergency & aortic dissection",
+       "ar": "ارتفاع الضغط وطوارئه وتسلخ الأبهر",
+       "questions": [
+        1,
+        3
+       ],
+       "printedQuestions": "1-3",
+       "flag": "L"
+      },
+      {
+       "id": "med.cvs.3",
+       "no": 3,
+       "page": 1,
+       "original": "Acute coronary syndrome (STEMI ,NSTEMI & unstable angina )",
+       "en": "Acute coronary syndrome (STEMI,NSTEMI & unstable angina)",
+       "ar": "متلازمة الشريان التاجي الحادة والذبحة غير المستقرة",
+       "questions": [
+        1,
+        3
+       ],
+       "printedQuestions": "1-3"
+      },
+      {
+       "id": "med.cvs.4",
+       "no": 4,
+       "page": 1,
+       "original": "Heart failure (systolic & diastolic ) acute pulmonary edema",
+       "en": "Heart failure (systolic & diastolic) acute pulmonary edema",
+       "ar": "فشل القلب الانقباضي والانبساطي ووذمة الرئة الحادة",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.cvs.5",
+       "no": 5,
+       "page": 1,
+       "original": "Cardiac tamponade & pericardial diseases",
+       "en": "Cardiac tamponade & pericardial diseases",
+       "ar": "اندحاس القلب وأمراض التامور",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.cvs.6",
+       "no": 6,
+       "page": 1,
+       "original": "Atrial fibrillation",
+       "en": "Atrial fibrillation",
+       "ar": "الرجفان الأذيني",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.cvs.7",
+       "no": 7,
+       "page": 1,
+       "original": "Supraventricular tachycardia",
+       "en": "Supraventricular tachycardia",
+       "ar": "تسرّع القلب فوق البطيني",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.cvs.8",
+       "no": 8,
+       "page": 1,
+       "original": "Rheumatic fever, Valvular heart disease Infective endocarditis &",
+       "en": "Rheumatic fever, valvular heart disease & infective endocarditis",
+       "ar": "الحمى الروماتيزمية وأمراض الصمامات والتهاب الشغاف العدوائي",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2",
+       "flag": "trailing-and"
+      },
+      {
+       "id": "med.cvs.9",
+       "no": 9,
+       "page": 1,
+       "original": "Congenital Heart Diseases; VSD, ASD, TOF, PDA",
+       "en": "Congenital Heart Diseases; VSD, ASD, TOF, PDA",
+       "ar": "أمراض القلب الخلقية وثقوب الحاجز ورباعية فالو والقناة الشريانية السالكة",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.cvs.10",
+       "no": 10,
+       "page": 1,
+       "original": "Cardiomyopathy",
+       "en": "Cardiomyopathy",
+       "ar": "اعتلال عضلة القلب",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.cvs.11",
+       "no": 11,
+       "page": 1,
+       "original": "Primary & secondary Prevention of cardiovascular diseases",
+       "en": "Primary & secondary Prevention of cardiovascular diseases",
+       "ar": "الوقاية الأولية والثانوية من أمراض القلب والأوعية",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      }
+     ],
+     "shared": false
+    },
+    {
+     "id": "resp",
+     "branch": null,
+     "en": "Respiratory",
+     "ar": "الجهاز التنفسي",
+     "original": "Respiratory",
+     "page": 1,
+     "rows": [
+      {
+       "id": "med.resp.12",
+       "no": 12,
+       "page": 1,
+       "original": "Asthma & allergic bronchitis",
+       "en": "Asthma & allergic bronchitis",
+       "ar": "الربو والتهاب القصبات التحسسي",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.resp.13",
+       "no": 13,
+       "page": 1,
+       "original": "Acute upper respiratory tract infection",
+       "en": "Acute upper respiratory tract infection",
+       "ar": "عدوى الجهاز التنفسي العلوي الحادة",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.resp.14",
+       "no": 14,
+       "page": 1,
+       "original": "The Pneumonias (lower resp. tract infections)",
+       "en": "The Pneumonias (lower resp. tract infections)",
+       "ar": "ذات الرئة وعدوى الجهاز التنفسي السفلي",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.resp.15",
+       "no": 15,
+       "page": 1,
+       "original": "Suppurative lung disease& Bronchiectasis",
+       "en": "Suppurative lung disease & Bronchiectasis",
+       "ar": "تقيح الرئة وتوسع القصبات",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.resp.16",
+       "no": 16,
+       "page": 1,
+       "original": "Pulmonary Tuberculosis",
+       "en": "Pulmonary Tuberculosis",
+       "ar": "السل الرئوي",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.resp.17",
+       "no": 17,
+       "page": 1,
+       "original": "Respiratory failure",
+       "en": "Respiratory failure",
+       "ar": "الفشل التنفسي",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.resp.18",
+       "no": 18,
+       "page": 1,
+       "original": "Pleural disease (effusion + Pneumothorax)",
+       "en": "Pleural disease (effusion + Pneumothorax)",
+       "ar": "أمراض الجنب والانصباب واسترواح الصدر",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.resp.19",
+       "no": 19,
+       "page": 1,
+       "original": "Lung cancer",
+       "en": "Lung cancer",
+       "ar": "سرطان الرئة",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.resp.20",
+       "no": 20,
+       "page": 1,
+       "original": "Acute pulmonary embolism",
+       "en": "Acute pulmonary embolism",
+       "ar": "الانصمام الرئوي الحاد",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.resp.21",
+       "no": 21,
+       "page": 1,
+       "original": "Chronic bronchitis and emphysema",
+       "en": "Chronic bronchitis and emphysema",
+       "ar": "التهاب القصبات المزمن والنفاخ الرئوي",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.resp.22",
+       "no": 22,
+       "page": 1,
+       "original": "Interstitial lung diseases , fibrosing alveolitis, Extrinsic allergic alveolitis",
+       "en": "Interstitial lung diseases, fibrosing alveolitis, Extrinsic allergic alveolitis",
+       "ar": "أمراض الرئة الخلالية والتهاب الأسناخ المليّف والتحسسي الخارجي",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.resp.23",
+       "no": 23,
+       "page": 1,
+       "original": "Adult respiratory distress syndrome",
+       "en": "Adult respiratory distress syndrome",
+       "ar": "متلازمة الضائقة التنفسية لدى البالغين",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      }
+     ],
+     "shared": false
+    },
+    {
+     "id": "gi",
+     "branch": null,
+     "en": "GIT & Hepatology",
+     "ar": "الهضم والكبد",
+     "original": "GIT & Hepatology",
+     "page": 1,
+     "rows": [
+      {
+       "id": "med.gi.24",
+       "no": 24,
+       "page": 1,
+       "original": "Oesophagitis & GERD",
+       "en": "Oesophagitis & GERD",
+       "ar": "التهاب المريء والارتجاع المعدي المريئي",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.gi.25",
+       "no": 25,
+       "page": 1,
+       "original": "Gastritis and Peptic ulcer",
+       "en": "Gastritis and Peptic ulcer",
+       "ar": "التهاب المعدة والقرحة الهضمية",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.gi.26",
+       "no": 26,
+       "page": 1,
+       "original": "GIT bleeding",
+       "en": "GIT bleeding",
+       "ar": "نزف الجهاز الهضمي",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.gi.27",
+       "no": 27,
+       "page": 2,
+       "original": "Malabsorption",
+       "en": "Malabsorption",
+       "ar": "سوء الامتصاص",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.gi.28",
+       "no": 28,
+       "page": 2,
+       "original": "Chronic inflammatory bowel diseases",
+       "en": "Chronic inflammatory bowel diseases",
+       "ar": "أمراض الأمعاء الالتهابية المزمنة",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.gi.29",
+       "no": 29,
+       "page": 2,
+       "original": "Irritable bowel syndrome",
+       "en": "Irritable bowel syndrome",
+       "ar": "متلازمة القولون العصبي",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.gi.30",
+       "no": 30,
+       "page": 2,
+       "original": "Viral hepatitis, Acute fulminant hepatic failure",
+       "en": "Viral hepatitis, Acute fulminant hepatic failure",
+       "ar": "التهاب الكبد الفيروسي والفشل الكبدي الخاطف",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.gi.31",
+       "no": 31,
+       "page": 2,
+       "original": "Fatty liver , Non- alcoholic fatty liver disease ( NAFLD)",
+       "en": "Fatty liver & non-alcoholic fatty liver disease (NAFLD)",
+       "ar": "الكبد الدهني والكبد الدهني غير الكحولي",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.gi.32",
+       "no": 32,
+       "page": 2,
+       "original": "Chronic liver disease Cirrhosis and portal hypertension",
+       "en": "Chronic liver disease Cirrhosis and portal hypertension",
+       "ar": "مرض الكبد المزمن والتشمع وفرط ضغط الوريد البابي",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.gi.33",
+       "no": 33,
+       "page": 2,
+       "original": "Drug induced liver disease",
+       "en": "Drug induced liver disease",
+       "ar": "أمراض الكبد الدوائية",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.gi.34",
+       "no": 34,
+       "page": 2,
+       "original": "acute pancreatitis & chronic Pancreatitis",
+       "en": "Acute pancreatitis & chronic Pancreatitis",
+       "ar": "التهاب البنكرياس الحاد والمزمن",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.gi.35",
+       "no": 35,
+       "page": 2,
+       "original": "Autoimmune Hepatitis",
+       "en": "Autoimmune Hepatitis",
+       "ar": "التهاب الكبد المناعي الذاتي",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.gi.36",
+       "no": 36,
+       "page": 2,
+       "original": "Metabolic liver disease; Wilson dis., Alfa1 antitrypsin deficiency , Hemochromatosis",
+       "en": "Metabolic liver disease — Wilson disease, alpha-1 antitrypsin deficiency & hemochromatosis",
+       "ar": "أمراض الكبد الاستقلابية وداء ويلسون وعوز ألفا 1 أنتي تريبسين وداء ترسب الأصبغة الدموية",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      }
+     ],
+     "shared": false
+    },
+    {
+     "id": "hem",
+     "branch": null,
+     "en": "Hematology & Oncology",
+     "ar": "الدم والأورام",
+     "original": "Haematology and Oncology",
+     "page": 2,
+     "rows": [
+      {
+       "id": "med.hem.37",
+       "no": 37,
+       "page": 2,
+       "original": "Aplastic anemia",
+       "en": "Aplastic anemia",
+       "ar": "فقر الدم اللاتنسجي",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.hem.38",
+       "no": 38,
+       "page": 2,
+       "original": "Anemia of chronic disease",
+       "en": "Anemia of chronic disease",
+       "ar": "فقر الدم المصاحب للأمراض المزمنة",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.hem.39",
+       "no": 39,
+       "page": 2,
+       "original": "Iron deficiency anemia",
+       "en": "Iron deficiency anemia",
+       "ar": "فقر الدم بعوز الحديد",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.hem.40",
+       "no": 40,
+       "page": 2,
+       "original": "Autoimmune hemolytic anemia",
+       "en": "Autoimmune hemolytic anemia",
+       "ar": "فقر الدم الانحلالي المناعي الذاتي",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.hem.41",
+       "no": 41,
+       "page": 2,
+       "original": "Hemoglobinopathies Thalassemia, sickle cell disease, G6PD deficiency",
+       "en": "Hemoglobinopathies, thalassemia, sickle cell disease & G6PD deficiency",
+       "ar": "اعتلالات الهيموغلوبين والثلاسيميا وفقر الدم المنجلي والفوال",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.hem.42",
+       "no": 42,
+       "page": 2,
+       "original": "Acute leukemia",
+       "en": "Acute leukemia",
+       "ar": "ابيضاض الدم الحاد",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.hem.43",
+       "no": 43,
+       "page": 2,
+       "original": "Bleeding disorders; Hemophilia & Von Willebrand dis. ITP",
+       "en": "Bleeding disorders — hemophilia, von Willebrand disease & ITP",
+       "ar": "اضطرابات النزف والناعور وداء فون ويلبراند ونقص الصفيحات المناعي",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.hem.44",
+       "no": 44,
+       "page": 2,
+       "original": "Chronic Leukaemia",
+       "en": "Chronic Leukaemia",
+       "ar": "ابيضاض الدم المزمن",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.hem.45",
+       "no": 45,
+       "page": 2,
+       "original": "Megaloplastic anemia",
+       "en": "Megaloblastic anemia",
+       "ar": "فقر الدم ضخم الأرومات",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1",
+       "flag": "typo"
+      },
+      {
+       "id": "med.hem.46",
+       "no": 46,
+       "page": 2,
+       "original": "Myelodysplastic syndrome",
+       "en": "Myelodysplastic syndrome",
+       "ar": "متلازمة خلل التنسج النقوي",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.hem.47",
+       "no": 47,
+       "page": 2,
+       "original": "Non-Hodgkin s lymphoma , Hodgkin Lymphoma",
+       "en": "Non-Hodgkin lymphoma & Hodgkin lymphoma",
+       "ar": "لمفوما هودجكين واللاهودجكينية",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.hem.48",
+       "no": 48,
+       "page": 2,
+       "original": "Bone marrow transplantation",
+       "en": "Bone marrow transplantation",
+       "ar": "زرع نخاع العظم",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.hem.49",
+       "no": 49,
+       "page": 2,
+       "original": "Tumor Lysis syndrome , Hypercalcemia",
+       "en": "Tumor Lysis syndrome, Hypercalcemia",
+       "ar": "متلازمة تحلل الورم وفرط كالسيوم الدم",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.hem.50",
+       "no": 50,
+       "page": 2,
+       "original": "Multiple myeloma",
+       "en": "Multiple myeloma",
+       "ar": "الورم النقوي المتعدد",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.hem.51",
+       "no": 51,
+       "page": 2,
+       "original": "Blood Transfusion& Complications",
+       "en": "Blood Transfusion & Complications",
+       "ar": "نقل الدم ومضاعفاته",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.hem.52",
+       "no": 52,
+       "page": 2,
+       "original": "Polycythaemias, Essential thrombocythemia",
+       "en": "Polycythaemias, Essential thrombocythemia",
+       "ar": "كثرة الحمر وكثرة الصفيحات الأساسية",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      }
+     ],
+     "shared": false
+    },
+    {
+     "id": "end",
+     "branch": null,
+     "en": "Endocrinology & Diabetes Mellitus",
+     "ar": "الغدد الصم والسكري",
+     "original": "Endocrinology & Diabetes Mellitus",
+     "page": 2,
+     "rows": [
+      {
+       "id": "med.end.53",
+       "no": 53,
+       "page": 2,
+       "original": "Hyperthyroidism",
+       "en": "Hyperthyroidism",
+       "ar": "فرط نشاط الغدة الدرقية",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.end.54",
+       "no": 54,
+       "page": 2,
+       "original": "Hypothyroidism and thyroiditis",
+       "en": "Hypothyroidism and thyroiditis",
+       "ar": "قصور الدرقية والتهابها",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.end.55",
+       "no": 55,
+       "page": 2,
+       "original": "Pituitary gland disorders",
+       "en": "Pituitary gland disorders",
+       "ar": "اضطرابات الغدة النخامية",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.end.56",
+       "no": 56,
+       "page": 2,
+       "original": "Adrenal insufficiency, Hyperfunction",
+       "en": "Adrenal insufficiency, Hyperfunction",
+       "ar": "قصور الكظر وفرط نشاطه",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.end.57",
+       "no": 57,
+       "page": 2,
+       "original": "Hyperparathyroidism Hypoparathyroidism and tetany",
+       "en": "Hyperparathyroidism, hypoparathyroidism & tetany",
+       "ar": "فرط نشاط جارات الدرق وقصورها والتكزز",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.end.58",
+       "no": 58,
+       "page": 2,
+       "original": "Hyperlipidaemia",
+       "en": "Hyperlipidaemia",
+       "ar": "فرط شحميات الدم",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.end.59",
+       "no": 59,
+       "page": 2,
+       "original": "diabetes Mellitus Acute complications Chronic complications",
+       "en": "Diabetes mellitus — acute & chronic complications",
+       "ar": "داء السكري ومضاعفاته الحادة والمزمنة",
+       "questions": [
+        1,
+        4
+       ],
+       "printedQuestions": "1-4"
+      },
+      {
+       "id": "med.end.60",
+       "no": 60,
+       "page": 2,
+       "original": "Osteoporosis, Osteomalacia and Vitamin",
+       "en": "Osteoporosis, Osteomalacia and Vitamin",
+       "ar": "هشاشة العظام ولينها وفيتامين غير محدد في المصدر",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1",
+       "flag": "incomplete"
+      },
+      {
+       "id": "med.end.61",
+       "no": 61,
+       "page": 2,
+       "original": "Hypogonadism , Hirsutism & Male infertility",
+       "en": "Hypogonadism, Hirsutism & Male infertility",
+       "ar": "قصور الغدد التناسلية والشعرانية والعقم الذكري",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.end.62",
+       "no": 62,
+       "page": 2,
+       "original": "Malnutrition ,Obesity, minerals",
+       "en": "Malnutrition,Obesity, minerals",
+       "ar": "سوء التغذية والسمنة والمعادن",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      }
+     ],
+     "shared": false
+    },
+    {
+     "id": "neuro",
+     "branch": null,
+     "en": "Neurology",
+     "ar": "الأعصاب",
+     "original": "Neurology",
+     "page": 2,
+     "rows": [
+      {
+       "id": "med.neuro.63",
+       "no": 63,
+       "page": 2,
+       "original": "Disease of cranial nerves 1-12 CN pasy",
+       "en": "Cranial nerve diseases — palsies I–XII",
+       "ar": "أمراض الأعصاب القحفية وشللها من الأول إلى الثاني عشر",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2",
+       "flag": "typo"
+      },
+      {
+       "id": "med.neuro.64",
+       "no": 64,
+       "page": 2,
+       "original": "Seizures , status Epilepticus",
+       "en": "Seizures, status Epilepticus",
+       "ar": "الاختلاجات والحالة الصرعية",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.neuro.65",
+       "no": 65,
+       "page": 2,
+       "original": "Demyelinating diseases ; multiple sclerosis",
+       "en": "Demyelinating diseases ; multiple sclerosis",
+       "ar": "أمراض زوال الميالين والتصلب المتعدد",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.neuro.66",
+       "no": 66,
+       "page": 2,
+       "original": "Cerebrovascular accident Ischemic & Haemorrhagic",
+       "en": "Cerebrovascular accident — ischemic & hemorrhagic",
+       "ar": "السكتة الدماغية الإقفارية والنزفية",
+       "questions": [
+        1,
+        3
+       ],
+       "printedQuestions": "1-3"
+      },
+      {
+       "id": "med.neuro.67",
+       "no": 67,
+       "page": 3,
+       "original": "Spinal cord diseases , Transverse myelitis",
+       "en": "Spinal cord diseases, Transverse myelitis",
+       "ar": "أمراض النخاع الشوكي والتهاب النخاع المستعرض",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.neuro.68",
+       "no": 68,
+       "page": 3,
+       "original": "Migraine & Headache Idiopathic intracranial hypertension",
+       "en": "Migraine, headache & idiopathic intracranial hypertension",
+       "ar": "الشقيقة والصداع وفرط الضغط داخل القحف مجهول السبب",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.neuro.69",
+       "no": 69,
+       "page": 3,
+       "original": "Infections of nervous system ( Meningitis& encephalitis)",
+       "en": "Infections of nervous system (Meningitis & encephalitis)",
+       "ar": "عدوى الجهاز العصبي والتهاب السحايا والدماغ",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.neuro.70",
+       "no": 70,
+       "page": 3,
+       "original": "peripheral neuropathy as Diabetic neuropathy Post-infective Neuropathy",
+       "en": "Peripheral neuropathy — diabetic & post-infective",
+       "ar": "اعتلال الأعصاب المحيطية السكري وما بعد العدوى",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.neuro.71",
+       "no": 71,
+       "page": 3,
+       "original": "Extrapyramidal disorders as parkinsonism",
+       "en": "Extrapyramidal disorders as parkinsonism",
+       "ar": "اضطرابات خارج الهرمية والباركنسونية",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.neuro.72",
+       "no": 72,
+       "page": 3,
+       "original": "Degenerative diseases of nervous system as motor neuron disease",
+       "en": "Degenerative diseases of nervous system as motor neuron disease",
+       "ar": "تنكس الجهاز العصبي ومرض العصبون الحركي",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      }
+     ],
+     "shared": false
+    },
+    {
+     "id": "renal",
+     "branch": null,
+     "en": "Nephrology",
+     "ar": "الكلى",
+     "original": "Nephrology",
+     "page": 3,
+     "rows": [
+      {
+       "id": "med.renal.73",
+       "no": 73,
+       "page": 3,
+       "original": "Nephrotic syndrome",
+       "en": "Nephrotic syndrome",
+       "ar": "المتلازمة النفروزية",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.renal.74",
+       "no": 74,
+       "page": 3,
+       "original": "Acute Renal Failure",
+       "en": "Acute Renal Failure",
+       "ar": "الفشل الكلوي الحاد",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.renal.75",
+       "no": 75,
+       "page": 3,
+       "original": "Renal Dialysis -CAPD",
+       "en": "Renal Dialysis -CAPD",
+       "ar": "الديلزة والغسل البريتوني المستمر المتنقل",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.renal.76",
+       "no": 76,
+       "page": 3,
+       "original": "Kidney Transplantation",
+       "en": "Kidney Transplantation",
+       "ar": "زرع الكلى",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.renal.77",
+       "no": 77,
+       "page": 3,
+       "original": "Glomerulonephritis",
+       "en": "Glomerulonephritis",
+       "ar": "التهاب كبيبات الكلى",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.renal.78",
+       "no": 78,
+       "page": 3,
+       "original": "Chronic Renal failure",
+       "en": "Chronic Renal failure",
+       "ar": "الفشل الكلوي المزمن",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.renal.79",
+       "no": 79,
+       "page": 3,
+       "original": "Electrolyte disturbance , water balance and Blood gas analysis",
+       "en": "Electrolyte disturbance, water balance and Blood gas analysis",
+       "ar": "اختلال الشوارد وتوازن الماء وتحليل غازات الدم",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.renal.80",
+       "no": 80,
+       "page": 3,
+       "original": "Systemic disease and the kidney",
+       "en": "Systemic disease and the kidney",
+       "ar": "الأمراض الجهازية والكلى",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.renal.81",
+       "no": 81,
+       "page": 3,
+       "original": "Urinary Tract Infection",
+       "en": "Urinary Tract Infection",
+       "ar": "التهاب المسالك البولية",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.renal.82",
+       "no": 82,
+       "page": 3,
+       "original": "Drug induced Nephropathy",
+       "en": "Drug induced Nephropathy",
+       "ar": "اعتلال الكلى الدوائي",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      }
+     ],
+     "shared": false,
+     "totalQuestions": 10,
+     "totalPage": 3
+    },
+    {
+     "id": "id",
+     "branch": null,
+     "en": "Infectious Diseases",
+     "ar": "الأمراض الانتقالية",
+     "original": "Infectious",
+     "page": 3,
+     "rows": [
+      {
+       "id": "med.id.83",
+       "no": 83,
+       "page": 3,
+       "original": "Infectious Mononucleosis",
+       "en": "Infectious Mononucleosis",
+       "ar": "كثرة الوحيدات العدوائية",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1`",
+       "flag": "stray-mark"
+      },
+      {
+       "id": "med.id.84",
+       "no": 84,
+       "page": 3,
+       "original": "Malaria , Leishmaniasis, Toxoplasmosis, Hydatid cyst",
+       "en": "Malaria, Leishmaniasis, Toxoplasmosis, Hydatid cyst",
+       "ar": "الملاريا والليشمانيا وداء المقوسات والأكياس المائية",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.id.85",
+       "no": 85,
+       "page": 3,
+       "original": "Exanthemata’s febrile illness as Measles , Mumps, Herpes simplex",
+       "en": "Exanthemata’s febrile illness as Measles, Mumps, Herpes simplex",
+       "ar": "الحمى الطفحية والحصبة والنكاف والهربس البسيط",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.id.86",
+       "no": 86,
+       "page": 3,
+       "original": "HIV infection",
+       "en": "HIV infection",
+       "ar": "عدوى فيروس العوز المناعي البشري",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.id.87",
+       "no": 87,
+       "page": 3,
+       "original": "Brucellosis & Salmonellosis",
+       "en": "Brucellosis & Salmonellosis",
+       "ar": "الحمى المالطية والسالمونيلا",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.id.88",
+       "no": 88,
+       "page": 3,
+       "original": "Food poisoning & Acute Diarrheal disease",
+       "en": "Food poisoning & Acute Diarrheal disease",
+       "ar": "التسمم الغذائي والإسهال الحاد",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.id.89",
+       "no": 89,
+       "page": 3,
+       "original": "Amoebiasis , Giardiasis and Helminthic infection",
+       "en": "Amoebiasis, Giardiasis and Helminthic infection",
+       "ar": "الأميبا والجيارديا والديدان",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.id.90",
+       "no": 90,
+       "page": 3,
+       "original": "Viral Haemorrhagic fever",
+       "en": "Viral Haemorrhagic fever",
+       "ar": "الحمى النزفية الفيروسية",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.id.91",
+       "no": 91,
+       "page": 3,
+       "original": "Tetanus and Rabies Staphylococcus & streptococcal infection",
+       "en": "Tetanus, rabies, staphylococcal & streptococcal infection",
+       "ar": "الكزاز وداء الكلب وعدوى العنقوديات والعقديات",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.id.92",
+       "no": 92,
+       "page": 3,
+       "original": "Systemic inflammatory response syndrome (SIRS)and septic shock",
+       "en": "Systemic inflammatory response syndrome (SIRS) and septic shock",
+       "ar": "متلازمة الاستجابة الالتهابية الجهازية والصدمة الإنتانية",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.id.93",
+       "no": 93,
+       "page": 3,
+       "original": "Fever of unknown origin",
+       "en": "Fever of unknown origin",
+       "ar": "الحمى مجهولة المنشأ",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      }
+     ],
+     "shared": false,
+     "totalQuestions": 10,
+     "totalPage": 3
+    },
+    {
+     "id": "rheum",
+     "branch": null,
+     "en": "Rheumatology",
+     "ar": "الروماتيزم",
+     "original": "Rheumatology",
+     "page": 3,
+     "rows": [
+      {
+       "id": "med.rheum.94",
+       "no": 94,
+       "page": 3,
+       "original": "Degenerative arthritis ; Spondylarthritis Osteoarthritis",
+       "en": "Degenerative arthritis, spondylarthritis & osteoarthritis",
+       "ar": "التهاب المفاصل التنكسي والفقاري والفصال العظمي",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.rheum.95",
+       "no": 95,
+       "page": 3,
+       "original": "Crystal arthropathy",
+       "en": "Crystal arthropathy",
+       "ar": "اعتلال المفاصل البلوري",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.rheum.96",
+       "no": 96,
+       "page": 3,
+       "original": "Metabolic bone diseases",
+       "en": "Metabolic bone diseases",
+       "ar": "أمراض العظام الاستقلابية",
+       "questions": [
+        1,
+        2
+       ],
+       "printedQuestions": "1-2"
+      },
+      {
+       "id": "med.rheum.97",
+       "no": 97,
+       "page": 3,
+       "original": "Rheumatoid arthritis",
+       "en": "Rheumatoid arthritis",
+       "ar": "التهاب المفاصل الروماتويدي",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.rheum.98",
+       "no": 98,
+       "page": 3,
+       "original": "Systemic lupus erythematosus",
+       "en": "Systemic lupus erythematosus",
+       "ar": "الذئبة الحمامية الجهازية",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.rheum.99",
+       "no": 99,
+       "page": 3,
+       "original": "Scleroderma",
+       "en": "Scleroderma",
+       "ar": "تصلب الجلد",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.rheum.100",
+       "no": 100,
+       "page": 3,
+       "original": "Vasculitis",
+       "en": "Vasculitis",
+       "ar": "التهاب الأوعية",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.rheum.101",
+       "no": 101,
+       "page": 3,
+       "original": "Dermatomyositis and polymyositis, Behcets syndrome",
+       "en": "Dermatomyositis and polymyositis, Behcets syndrome",
+       "ar": "التهاب الجلد والعضلات والتهاب العضلات المتعدد ومتلازمة بهجت",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.rheum.102",
+       "no": 102,
+       "page": 3,
+       "original": "Sjogrens syndrome",
+       "en": "Sjögren syndrome",
+       "ar": "متلازمة شوغرن",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      }
+     ],
+     "shared": false,
+     "totalQuestions": 8,
+     "totalPage": 3
+    },
+    {
+     "id": "derm",
+     "branch": null,
+     "en": "Dermatology",
+     "ar": "الجلدية",
+     "original": "Dermatology",
+     "page": 3,
+     "rows": [
+      {
+       "id": "med.derm.103",
+       "no": 103,
+       "page": 3,
+       "original": "Psoriasis",
+       "en": "Psoriasis",
+       "ar": "الصدفية",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.derm.104",
+       "no": 104,
+       "page": 3,
+       "original": "Urticaria and Erythema",
+       "en": "Urticaria and Erythema",
+       "ar": "الشرى والحمامى",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": "1"
+      },
+      {
+       "id": "med.derm.105",
+       "no": 105,
+       "page": 3,
+       "original": "Sexually Transmitted diseases",
+       "en": "Sexually Transmitted diseases",
+       "ar": "الأمراض المنقولة جنسياً",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      }
+     ],
+     "shared": false,
+     "totalQuestions": 2,
+     "totalPage": 4
+    },
+    {
+     "id": "psych",
+     "branch": null,
+     "en": "Psychiatry",
+     "ar": "الطب النفسي",
+     "original": "Psychiatry",
+     "page": 4,
+     "rows": [
+      {
+       "id": "med.psych.106",
+       "no": 106,
+       "page": 4,
+       "original": "Mood disorders",
+       "en": "Mood disorders",
+       "ar": "اضطرابات المزاج",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.psych.107",
+       "no": 107,
+       "page": 4,
+       "original": "Schizophrenia",
+       "en": "Schizophrenia",
+       "ar": "الفصام",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      },
+      {
+       "id": "med.psych.108",
+       "no": 108,
+       "page": 4,
+       "original": "Psychosomatic disorders",
+       "en": "Psychosomatic disorders",
+       "ar": "الاضطرابات النفسجسمية",
+       "questions": [
+        0,
+        1
+       ],
+       "printedQuestions": "0-1"
+      }
+     ],
+     "shared": false,
+     "totalQuestions": 2,
+     "totalPage": 4
+    }
+   ]
+  },
+  {
+   "id": "sur",
+   "en": "Surgery",
+   "ar": "الجراحة",
+   "source": "Surgery BluePrint 2025.pdf",
+   "pages": 8,
+   "printed": "2024–2025",
+   "examItems": 100,
+   "branches": [
+    {
+     "id": "general",
+     "en": "General Surgery",
+     "ar": "الجراحة العامة",
+     "percent": 40,
+     "page": 1,
+     "original": "General Surgery"
+    }
+   ],
+   "groups": [
+    {
+     "id": "basic",
+     "branch": "general",
+     "en": "Basic surgical principles",
+     "ar": "مبادئ الجراحة",
+     "original": "Basic surgical principles",
+     "page": 2,
+     "rows": [
+      {
+       "id": "sur.basic.1",
+       "no": 1,
+       "page": 2,
+       "original": "Metabolic response to injury",
+       "en": "Metabolic response to injury",
+       "ar": "الاستجابة الاستقلابية للإصابة"
+      },
+      {
+       "id": "sur.basic.2",
+       "no": 2,
+       "page": 2,
+       "original": "Shock, hemorrhage and transfusion",
+       "en": "Shock, hemorrhage and transfusion",
+       "ar": "الصدمة والنزف ونقل الدم"
+      },
+      {
+       "id": "sur.basic.3",
+       "no": 3,
+       "page": 2,
+       "original": "Wound healing and tissue repair",
+       "en": "Wound healing and tissue repair",
+       "ar": "التئام الجروح وإصلاح الأنسجة"
+      },
+      {
+       "id": "sur.basic.4",
+       "no": 4,
+       "page": 2,
+       "original": "Surgical infection",
+       "en": "Surgical infection",
+       "ar": "العدوى الجراحية"
+      },
+      {
+       "id": "sur.basic.5",
+       "no": 5,
+       "page": 2,
+       "original": "Tropical infections",
+       "en": "Tropical infections",
+       "ar": "العدوى المدارية"
+      },
+      {
+       "id": "sur.basic.6",
+       "no": 6,
+       "page": 2,
+       "original": "Basic surgical skills",
+       "en": "Basic surgical skills",
+       "ar": "المهارات الجراحية الأساسية"
+      },
+      {
+       "id": "sur.basic.7",
+       "no": 7,
+       "page": 2,
+       "original": "Principles of minimal access surgery",
+       "en": "Principles of minimal access surgery",
+       "ar": "مبادئ الجراحة طفيفة التوغل"
+      },
+      {
+       "id": "sur.basic.8",
+       "no": 8,
+       "page": 2,
+       "original": "Principles of oncology",
+       "en": "Principles of oncology",
+       "ar": "مبادئ علم الأورام"
+      },
+      {
+       "id": "sur.basic.9",
+       "no": 9,
+       "page": 2,
+       "original": "Tissue and molecular diagnosis",
+       "en": "Tissue and molecular diagnosis",
+       "ar": "التشخيص النسيجي والجزيئي"
+      },
+      {
+       "id": "sur.basic.10",
+       "no": 10,
+       "page": 2,
+       "original": "Ethics/patient safety",
+       "en": "Ethics / patient safety",
+       "ar": "الأخلاقيات وسلامة المريض"
+      }
+     ],
+     "shared": true,
+     "percent": 2,
+     "totalPage": 2
+    },
+    {
+     "id": "children",
+     "branch": "general",
+     "en": "General pediatrics",
+     "ar": "جراحة الأطفال",
+     "original": "General pediatrics",
+     "page": 2,
+     "rows": [
+      {
+       "id": "sur.children.1",
+       "no": 1,
+       "page": 2,
+       "original": "Pediatric pathologies and surgery",
+       "en": "Pediatric pathologies and surgery",
+       "ar": "أمراض الأطفال وجراحتها"
+      },
+      {
+       "id": "sur.children.2",
+       "no": 2,
+       "page": 2,
+       "original": "Trauma in children",
+       "en": "Trauma in children",
+       "ar": "الإصابات عند الأطفال"
+      }
+     ],
+     "shared": true,
+     "percent": 2,
+     "totalPage": 2
+    },
+    {
+     "id": "peri",
+     "branch": "general",
+     "en": "Peri-operative care",
+     "ar": "العناية المحيطة بالجراحة",
+     "original": "Peri-operative care",
+     "page": 2,
+     "rows": [
+      {
+       "id": "sur.peri.1",
+       "no": 1,
+       "page": 2,
+       "original": "Peri-operative care to high risk patients.",
+       "en": "Peri-operative care to high risk patients.",
+       "ar": "رعاية المرضى مرتفعي الخطورة حول الجراحة"
+      },
+      {
+       "id": "sur.peri.2",
+       "no": 2,
+       "page": 2,
+       "original": "Day case surgery",
+       "en": "Day case surgery",
+       "ar": "جراحة اليوم الواحد"
+      },
+      {
+       "id": "sur.peri.3",
+       "no": 3,
+       "page": 2,
+       "original": "Nutrition and fluid therapy",
+       "en": "Nutrition and fluid therapy",
+       "ar": "التغذية والعلاج بالسوائل"
+      }
+     ],
+     "shared": true,
+     "percent": 2,
+     "totalPage": 2
+    },
+    {
+     "id": "wall",
+     "branch": "general",
+     "en": "Abdominal wall, Hernia And Umbilicus",
+     "ar": "جدار البطن والفتق والسرة",
+     "original": "Abdominal wall, Hernia And Umbilicus",
+     "page": 2,
+     "rows": [
+      {
+       "id": "sur.wall.1",
+       "no": 1,
+       "page": 2,
+       "original": "Hernia (anatomy/types/presentation/surgery)",
+       "en": "Hernia (anatomy / types / presentation / surgery)",
+       "ar": "الفتق وتشريحه وأنواعه وأعراضه وجراحته"
+      },
+      {
+       "id": "sur.wall.2",
+       "no": 2,
+       "page": 2,
+       "original": "Abdominal/umblical infections & tumors",
+       "en": "Abdominal / umbilical infections & tumors",
+       "ar": "التهابات وأورام البطن والسرة"
+      }
+     ],
+     "shared": true,
+     "percent": 3,
+     "totalPage": 2
+    },
+    {
+     "id": "foot",
+     "branch": "general",
+     "en": "Diabetic foot, ulcer, sinus, fistula and cyst",
+     "ar": "القدم السكرية والقرح والنواسير والأكياس",
+     "original": "Diabetic foot, ulcer, sinus, fistula and cyst",
+     "page": 2,
+     "rows": [
+      {
+       "id": "sur.foot.1",
+       "no": 1,
+       "page": 2,
+       "original": "Diabetic foot (anatomy, classification, management)",
+       "en": "Diabetic foot (anatomy, classification, management)",
+       "ar": "القدم السكرية وتشريحها وتصنيفها وتدبيرها"
+      },
+      {
+       "id": "sur.foot.2",
+       "no": 2,
+       "page": 2,
+       "original": "Ulcers (classification, causes, management)",
+       "en": "Ulcers (classification, causes, management)",
+       "ar": "القرح وتصنيفها وأسبابها وتدبيرها"
+      },
+      {
+       "id": "sur.foot.3",
+       "no": 3,
+       "page": 2,
+       "original": "Sinuses (classification, causes, management)",
+       "en": "Sinuses (classification, causes, management)",
+       "ar": "الجيوب وتصنيفها وأسبابها وتدبيرها"
+      },
+      {
+       "id": "sur.foot.4",
+       "no": 4,
+       "page": 2,
+       "original": "Fistula (classification, causes, management)",
+       "en": "Fistula (classification, causes, management)",
+       "ar": "النواسير وتصنيفها وأسبابها وتدبيرها"
+      },
+      {
+       "id": "sur.foot.5",
+       "no": 5,
+       "page": 2,
+       "original": "Cysts (classification, causes, management)",
+       "en": "Cysts (classification, causes, management)",
+       "ar": "الأكياس وتصنيفها وأسبابها وتدبيرها"
+      }
+     ],
+     "shared": true,
+     "percent": 1,
+     "totalPage": 2
+    },
+    {
+     "id": "git",
+     "branch": "general",
+     "en": "GIT",
+     "ar": "الجهاز الهضمي",
+     "original": "GIT",
+     "page": 2,
+     "rows": [
+      {
+       "id": "sur.git.1",
+       "no": 1,
+       "page": 2,
+       "original": "History and examination of the abdomen",
+       "en": "History and examination of the abdomen",
+       "ar": "القصة المرضية وفحص البطن"
+      },
+      {
+       "id": "sur.git.2",
+       "no": 2,
+       "page": 2,
+       "original": "Gastrointestinal endoscopy",
+       "en": "Gastrointestinal endoscopy",
+       "ar": "تنظير الجهاز الهضمي"
+      },
+      {
+       "id": "sur.git.3",
+       "no": 3,
+       "page": 2,
+       "original": "The peritoneum/Mesentery/Retroperitoneum",
+       "en": "The peritoneum / Mesentery / Retroperitoneum",
+       "ar": "الصفاق والمساريقا وخلف الصفاق"
+      },
+      {
+       "id": "sur.git.4",
+       "no": 4,
+       "page": 2,
+       "original": "The esophagus",
+       "en": "The esophagus",
+       "ar": "المريء"
+      },
+      {
+       "id": "sur.git.5",
+       "no": 5,
+       "page": 2,
+       "original": "The stomach and duodenum",
+       "en": "The stomach and duodenum",
+       "ar": "المعدة والاثنا عشر"
+      },
+      {
+       "id": "sur.git.6",
+       "no": 6,
+       "page": 2,
+       "original": "Bariatric and metabolic surgery",
+       "en": "Bariatric and metabolic surgery",
+       "ar": "جراحة السمنة والاستقلاب"
+      },
+      {
+       "id": "sur.git.7",
+       "no": 7,
+       "page": 2,
+       "original": "The liver",
+       "en": "The liver",
+       "ar": "الكبد"
+      },
+      {
+       "id": "sur.git.8",
+       "no": 8,
+       "page": 2,
+       "original": "The spleen",
+       "en": "The spleen",
+       "ar": "الطحال"
+      },
+      {
+       "id": "sur.git.9",
+       "no": 9,
+       "page": 2,
+       "original": "The gall bladder",
+       "en": "The gall bladder",
+       "ar": "المرارة"
+      },
+      {
+       "id": "sur.git.10",
+       "no": 10,
+       "page": 2,
+       "original": "The bile ducts",
+       "en": "The bile ducts",
+       "ar": "القنوات الصفراوية"
+      },
+      {
+       "id": "sur.git.11",
+       "no": 11,
+       "page": 2,
+       "original": "The pancreas",
+       "en": "The pancreas",
+       "ar": "البنكرياس"
+      },
+      {
+       "id": "sur.git.12",
+       "no": 12,
+       "page": 2,
+       "original": "The small intestine",
+       "en": "The small intestine",
+       "ar": "الأمعاء الدقيقة"
+      },
+      {
+       "id": "sur.git.13",
+       "no": 13,
+       "page": 2,
+       "original": "Inflammatory and functional bowel disorders",
+       "en": "Inflammatory and functional bowel disorders",
+       "ar": "أمراض الأمعاء الالتهابية والوظيفية"
+      },
+      {
+       "id": "sur.git.14",
+       "no": 14,
+       "page": 2,
+       "original": "The appendix",
+       "en": "The appendix",
+       "ar": "الزائدة الدودية"
+      },
+      {
+       "id": "sur.git.15",
+       "no": 15,
+       "page": 2,
+       "original": "The large intestine",
+       "en": "The large intestine",
+       "ar": "الأمعاء الغليظة"
+      },
+      {
+       "id": "sur.git.16",
+       "no": 16,
+       "page": 2,
+       "original": "Intestinal obstruction",
+       "en": "Intestinal obstruction",
+       "ar": "انسداد الأمعاء"
+      },
+      {
+       "id": "sur.git.17",
+       "no": 17,
+       "page": 2,
+       "original": "The rectum",
+       "en": "The rectum",
+       "ar": "المستقيم"
+      },
+      {
+       "id": "sur.git.18",
+       "no": 18,
+       "page": 2,
+       "original": "The anus and anal canal",
+       "en": "The anus and anal canal",
+       "ar": "الشرج والقناة الشرجية"
+      }
+     ],
+     "shared": true,
+     "percent": 18,
+     "totalPage": 2
+    },
+    {
+     "id": "atls",
+     "branch": "general",
+     "en": "ATLS principles",
+     "ar": "دعم الحياة المتقدم في الإصابات",
+     "original": "ATLS principles",
+     "page": 3,
+     "rows": [
+      {
+       "id": "sur.atls.1",
+       "no": 1,
+       "page": 3,
+       "original": "Primary survey",
+       "en": "Primary survey",
+       "ar": "المسح الأولي"
+      },
+      {
+       "id": "sur.atls.2",
+       "no": 2,
+       "page": 3,
+       "original": "Secondary survey",
+       "en": "Secondary survey",
+       "ar": "المسح الثانوي"
+      }
+     ],
+     "shared": true,
+     "percent": 5,
+     "totalPage": 3
+    },
+    {
+     "id": "breast",
+     "branch": "general",
+     "en": "Breast",
+     "ar": "الثدي",
+     "original": "Breast",
+     "page": 3,
+     "rows": [
+      {
+       "id": "sur.breast.1",
+       "no": 1,
+       "page": 3,
+       "original": "Inflammatory disorders/Anatomy",
+       "en": "Inflammatory disorders / Anatomy",
+       "ar": "تشريح الثدي والاضطرابات الالتهابية"
+      },
+      {
+       "id": "sur.breast.2",
+       "no": 2,
+       "page": 3,
+       "original": "Nipple & areola diseases and discharge",
+       "en": "Nipple & areola diseases and discharge",
+       "ar": "أمراض الحلمة والهالة والإفرازات"
+      },
+      {
+       "id": "sur.breast.3",
+       "no": 3,
+       "page": 3,
+       "original": "Breast lumps/tumors",
+       "en": "Breast lumps / tumors",
+       "ar": "كتل الثدي وأورامه"
+      }
+     ],
+     "shared": true,
+     "percent": 3,
+     "totalPage": 3
+    },
+    {
+     "id": "thy",
+     "branch": "general",
+     "en": "Thyroid/Endocrine diseases",
+     "ar": "الدرقية والغدد الصم",
+     "original": "Thyroid/Endocrine diseases",
+     "page": 3,
+     "rows": [
+      {
+       "id": "sur.thy.1",
+       "no": 1,
+       "page": 3,
+       "original": "Thyroid anatomy and investigations",
+       "en": "Thyroid anatomy and investigations",
+       "ar": "تشريح الدرقية وفحوصاتها"
+      },
+      {
+       "id": "sur.thy.2",
+       "no": 2,
+       "page": 3,
+       "original": "Hyperthyroidism and hypothyroidism",
+       "en": "Hyperthyroidism and hypothyroidism",
+       "ar": "فرط نشاط الدرقية وقصورها"
+      },
+      {
+       "id": "sur.thy.3",
+       "no": 3,
+       "page": 3,
+       "original": "Inflammatory diseases of thyroid",
+       "en": "Inflammatory diseases of thyroid",
+       "ar": "التهابات الدرقية"
+      },
+      {
+       "id": "sur.thy.4",
+       "no": 4,
+       "page": 3,
+       "original": "Goitre/Neck masses",
+       "en": "Goitre / Neck masses",
+       "ar": "الدراق وكتل العنق"
+      },
+      {
+       "id": "sur.thy.5",
+       "no": 5,
+       "page": 3,
+       "original": "Thyroid nodules (benign, malignant)",
+       "en": "Thyroid nodules (benign, malignant)",
+       "ar": "العقيدات الدرقية الحميدة والخبيثة"
+      },
+      {
+       "id": "sur.thy.6",
+       "no": 6,
+       "page": 3,
+       "original": "Post thyroid surgery emergencies",
+       "en": "Post thyroid surgery emergencies",
+       "ar": "طوارئ ما بعد جراحة الدرقية"
+      },
+      {
+       "id": "sur.thy.7",
+       "no": 7,
+       "page": 3,
+       "original": "Parathyroid disorders.",
+       "en": "Parathyroid disorders.",
+       "ar": "اضطرابات جارات الدرق"
+      },
+      {
+       "id": "sur.thy.8",
+       "no": 8,
+       "page": 3,
+       "original": "Adrenal disorders/surgery",
+       "en": "Adrenal disorders / surgery",
+       "ar": "أمراض الكظر وجراحتها"
+      },
+      {
+       "id": "sur.thy.9",
+       "no": 9,
+       "page": 3,
+       "original": "Multiple endocrine neoplasias (MEN)",
+       "en": "Multiple endocrine neoplasias (MEN)",
+       "ar": "الأورام الصماوية المتعددة"
+      }
+     ],
+     "shared": true,
+     "percent": 3,
+     "totalPage": 3
+    },
+    {
+     "id": "neck",
+     "branch": "general",
+     "en": "Head and neck",
+     "ar": "الرأس والعنق",
+     "original": "Head and neck",
+     "page": 3,
+     "rows": [
+      {
+       "id": "sur.neck.1",
+       "no": 1,
+       "page": 3,
+       "original": "Cervical lymphadenopathy",
+       "en": "Cervical lymphadenopathy",
+       "ar": "تضخم العقد اللمفاوية الرقبية"
+      },
+      {
+       "id": "sur.neck.2",
+       "no": 2,
+       "page": 3,
+       "original": "Salivary gland disorders",
+       "en": "Salivary gland disorders",
+       "ar": "اضطرابات الغدد اللعابية"
+      },
+      {
+       "id": "sur.neck.3",
+       "no": 3,
+       "page": 3,
+       "original": "Congenital cysts/Pharyngeal pouch",
+       "en": "Congenital cysts / Pharyngeal pouch",
+       "ar": "الأكياس الخلقية والرتج البلعومي"
+      }
+     ],
+     "shared": true,
+     "percent": 1,
+     "totalPage": 3
+    },
+    {
+     "id": "ortho",
+     "branch": null,
+     "en": "Orthopedics",
+     "ar": "العظام والكسور",
+     "original": "Orthopedics",
+     "page": 4,
+     "rows": [
+      {
+       "id": "sur.ortho.p4-01",
+       "no": null,
+       "page": 4,
+       "original": "Approach to patients with multiple traumas",
+       "en": "Approach to patients with multiple traumas",
+       "ar": "تقييم المصاب برضوض متعددة",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-02",
+       "no": null,
+       "page": 4,
+       "original": "Classification of fractures",
+       "en": "Classification of fractures",
+       "ar": "تصنيف الكسور",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-03",
+       "no": null,
+       "page": 4,
+       "original": "Local and systemic complications of fractures",
+       "en": "Local and systemic complications of fractures",
+       "ar": "المضاعفات الموضعية والجهازية للكسور",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-04",
+       "no": null,
+       "page": 4,
+       "original": "Shoulder fractures/dislocations",
+       "en": "Shoulder fractures / dislocations",
+       "ar": "كسور الكتف وخلوعه",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-05",
+       "no": null,
+       "page": 4,
+       "original": "Humerus fractures/Elbow dislocations",
+       "en": "Humerus fractures / Elbow dislocations",
+       "ar": "كسور العضد وخلوع المرفق",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-06",
+       "no": null,
+       "page": 4,
+       "original": "Radius and ulna fractures",
+       "en": "Radius and ulna fractures",
+       "ar": "كسور الكعبرة والزند",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-07",
+       "no": null,
+       "page": 4,
+       "original": "Wrist and hand fractures",
+       "en": "Wrist and hand fractures",
+       "ar": "كسور الرسغ واليد",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-08",
+       "no": null,
+       "page": 4,
+       "original": "Spine fractures",
+       "en": "Spine fractures",
+       "ar": "كسور العمود الفقري",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-09",
+       "no": null,
+       "page": 4,
+       "original": "Pelvic fractures",
+       "en": "Pelvic fractures",
+       "ar": "كسور الحوض",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-10",
+       "no": null,
+       "page": 4,
+       "original": "Hip and acetabulum fractures/dislocations",
+       "en": "Hip and acetabulum fractures / dislocations",
+       "ar": "كسور وخلوع الورك والحُق",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-11",
+       "no": null,
+       "page": 4,
+       "original": "Femoral fractures",
+       "en": "Femoral fractures",
+       "ar": "كسور عظم الفخذ",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-12",
+       "no": null,
+       "page": 4,
+       "original": "Knee joint dislocation",
+       "en": "Knee joint dislocation",
+       "ar": "خلع الركبة",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-13",
+       "no": null,
+       "page": 4,
+       "original": "Tibia and fibula fractures",
+       "en": "Tibia and fibula fractures",
+       "ar": "كسور الظنبوب والشظية",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-14",
+       "no": null,
+       "page": 4,
+       "original": "Ankle and foot injuries",
+       "en": "Ankle and foot injuries",
+       "ar": "إصابات الكاحل والقدم",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-15",
+       "no": null,
+       "page": 4,
+       "original": "Nerve injuries",
+       "en": "Nerve injuries",
+       "ar": "إصابات الأعصاب",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-16",
+       "no": null,
+       "page": 4,
+       "original": "Bone and joint infections (acute and chronic)",
+       "en": "Bone and joint infections (acute and chronic)",
+       "ar": "التهابات العظام والمفاصل الحادة والمزمنة",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-17",
+       "no": null,
+       "page": 4,
+       "original": "Genetic and metabolic disorders of bones/ Neuromuscular disorders",
+       "en": "Genetic and metabolic disorders of bones / Neuromuscular disorders",
+       "ar": "أمراض العظام الوراثية والاستقلابية والاضطرابات العصبية العضلية",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-18",
+       "no": null,
+       "page": 4,
+       "original": "Bone and joint tumors (benign, malignant)",
+       "en": "Bone and joint tumors (benign, malignant)",
+       "ar": "أورام العظام والمفاصل الحميدة والخبيثة",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-19",
+       "no": null,
+       "page": 4,
+       "original": "Non-traumatic disorders of the shoulder",
+       "en": "Non-traumatic disorders of the shoulder",
+       "ar": "أمراض الكتف غير الرضية",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-20",
+       "no": null,
+       "page": 4,
+       "original": "Non-traumatic disorders of the elbow, wrist and hand",
+       "en": "Non-traumatic disorders of the elbow, wrist and hand",
+       "ar": "أمراض المرفق والرسغ واليد غير الرضية",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-21",
+       "no": null,
+       "page": 4,
+       "original": "Non-traumatic disorders of the hip",
+       "en": "Non-traumatic disorders of the hip",
+       "ar": "أمراض الورك غير الرضية",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-22",
+       "no": null,
+       "page": 4,
+       "original": "Non-traumatic disorders of the knee",
+       "en": "Non-traumatic disorders of the knee",
+       "ar": "أمراض الركبة غير الرضية",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-23",
+       "no": null,
+       "page": 4,
+       "original": "Non-traumatic disorders of the ankle and foot",
+       "en": "Non-traumatic disorders of the ankle and foot",
+       "ar": "أمراض الكاحل والقدم غير الرضية",
+       "percent": 1
+      },
+      {
+       "id": "sur.ortho.p4-24",
+       "no": null,
+       "page": 4,
+       "original": "Non-traumatic disorders of the neck and spine",
+       "en": "Non-traumatic disorders of the neck and spine",
+       "ar": "أمراض العنق والعمود الفقري غير الرضية",
+       "percent": 1
+      }
+     ],
+     "shared": false,
+     "percent": 24,
+     "totalPage": 4
+    },
+    {
+     "id": "uro",
+     "branch": null,
+     "en": "Urology",
+     "ar": "المسالك البولية",
+     "original": "Urology",
+     "page": 4,
+     "rows": [
+      {
+       "id": "sur.uro.p4-01",
+       "no": null,
+       "page": 4,
+       "original": "Urolithiasis",
+       "en": "Urolithiasis",
+       "ar": "حصى المسالك البولية",
+       "percent": 2
+      },
+      {
+       "id": "sur.uro.p4-02",
+       "no": null,
+       "page": 4,
+       "original": "Uro-oncology",
+       "en": "Uro-oncology",
+       "ar": "أورام الجهاز البولي",
+       "percent": 2
+      },
+      {
+       "id": "sur.uro.p4-03",
+       "no": null,
+       "page": 4,
+       "original": "BPH/LUTS",
+       "en": "BPH / LUTS",
+       "ar": "تضخم البروستات الحميد وأعراض المسالك السفلية",
+       "percent": 2
+      },
+      {
+       "id": "sur.uro.p4-04",
+       "no": null,
+       "page": 4,
+       "original": "Urinary tract infections and inflammation",
+       "en": "Urinary tract infections and inflammation",
+       "ar": "عدوى المسالك البولية والتهابها",
+       "percent": 2
+      },
+      {
+       "id": "sur.uro.p4-05",
+       "no": null,
+       "page": 4,
+       "original": "Urology trauma/Emergencies",
+       "en": "Urology trauma / Emergencies",
+       "ar": "إصابات وطوارئ المسالك البولية",
+       "percent": 1
+      },
+      {
+       "id": "sur.uro.p4-06",
+       "no": null,
+       "page": 4,
+       "original": "Congenital anomalies of the urinary and genital tract",
+       "en": "Congenital anomalies of the urinary and genital tract",
+       "ar": "تشوهات الجهاز البولي والتناسلي الخلقية",
+       "percent": 1
+      },
+      {
+       "id": "sur.uro.p4-07",
+       "no": null,
+       "page": 4,
+       "original": "Male infertility",
+       "en": "Male infertility",
+       "ar": "العقم الذكري",
+       "percent": 1
+      },
+      {
+       "id": "sur.uro.p4-08",
+       "no": null,
+       "page": 4,
+       "original": "Erectile dysfunction",
+       "en": "Erectile dysfunction",
+       "ar": "ضعف الانتصاب",
+       "percent": 1
+      },
+      {
+       "id": "sur.uro.p4-09",
+       "no": null,
+       "page": 4,
+       "original": "Benign scrotal conditions",
+       "en": "Benign scrotal conditions",
+       "ar": "أمراض الصفن الحميدة",
+       "percent": 1
+      },
+      {
+       "id": "sur.uro.p4-10",
+       "no": null,
+       "page": 4,
+       "original": "Neurogenic bladder/Urinary incontinence//Urology instruments",
+       "en": "Neurogenic bladder / urinary incontinence / urology instruments",
+       "ar": "المثانة العصبية وسلس البول وأدوات المسالك",
+       "percent": 1
+      }
+     ],
+     "shared": false,
+     "percent": 14,
+     "totalPage": 4
+    },
+    {
+     "id": "ct",
+     "branch": null,
+     "en": "Cardiothoracic/Vascular Surgery",
+     "ar": "جراحة القلب والصدر والأوعية",
+     "original": "Cardiothoracic/Vascular Surgery",
+     "page": 5,
+     "rows": [
+      {
+       "id": "sur.ct.p5-01",
+       "no": null,
+       "page": 5,
+       "original": "Thoracic and vascular trauma/emergencies",
+       "en": "Thoracic and vascular trauma / emergencies",
+       "ar": "إصابات وطوارئ الصدر والأوعية",
+       "percent": 2
+      },
+      {
+       "id": "sur.ct.p5-02",
+       "no": null,
+       "page": 5,
+       "original": "Arterial disorders",
+       "en": "Arterial disorders",
+       "ar": "اضطرابات الشرايين",
+       "percent": 1
+      },
+      {
+       "id": "sur.ct.p5-03",
+       "no": null,
+       "page": 5,
+       "original": "Venous disorders",
+       "en": "Venous disorders",
+       "ar": "اضطرابات الأوردة",
+       "percent": 1
+      },
+      {
+       "id": "sur.ct.p5-04",
+       "no": null,
+       "page": 5,
+       "original": "Lymphatic disorders/Cardio-thoracic and vascular tumors",
+       "en": "Lymphatic disorders / Cardio-thoracic and vascular tumors",
+       "ar": "الأمراض اللمفاوية وأورام القلب والصدر والأوعية",
+       "percent": 1
+      },
+      {
+       "id": "sur.ct.p5-05",
+       "no": null,
+       "page": 5,
+       "original": "Cardiothoracic anatomy/disorders/instruments",
+       "en": "Cardiothoracic anatomy / disorders / instruments",
+       "ar": "تشريح القلب والصدر واضطراباتهما وأدوات الجراحة",
+       "percent": 1
+      }
+     ],
+     "shared": false,
+     "percent": 6,
+     "totalPage": 5
+    },
+    {
+     "id": "rad",
+     "branch": null,
+     "en": "Radiology",
+     "ar": "الأشعة",
+     "original": "Radiology",
+     "page": 5,
+     "rows": [
+      {
+       "id": "sur.rad.p5-01",
+       "no": null,
+       "page": 5,
+       "original": "Head and neck imaging",
+       "en": "Head and neck imaging",
+       "ar": "تصوير الرأس والعنق",
+       "percent": 1
+      },
+      {
+       "id": "sur.rad.p5-02",
+       "no": null,
+       "page": 5,
+       "original": "Chest imaging",
+       "en": "Chest imaging",
+       "ar": "تصوير الصدر",
+       "percent": 1
+      },
+      {
+       "id": "sur.rad.p5-03",
+       "no": null,
+       "page": 5,
+       "original": "Abdomino-pelvic imaging",
+       "en": "Abdomino-pelvic imaging",
+       "ar": "تصوير البطن والحوض",
+       "percent": 1
+      },
+      {
+       "id": "sur.rad.p5-04",
+       "no": null,
+       "page": 5,
+       "original": "Urinary tract imaging",
+       "en": "Urinary tract imaging",
+       "ar": "تصوير الجهاز البولي",
+       "percent": 1
+      },
+      {
+       "id": "sur.rad.p5-05",
+       "no": null,
+       "page": 5,
+       "original": "Bones/joints imaging",
+       "en": "Bones / joints imaging",
+       "ar": "تصوير العظام والمفاصل",
+       "percent": 1
+      },
+      {
+       "id": "sur.rad.p5-06",
+       "no": null,
+       "page": 5,
+       "original": "Vascular imaging/Basic principles and safety/Interventional radiology",
+       "en": "Vascular imaging / Basic principles and safety / Interventional radiology",
+       "ar": "تصوير الأوعية والمبادئ والسلامة والأشعة التداخلية",
+       "percent": 1
+      }
+     ],
+     "shared": false,
+     "percent": 6,
+     "totalPage": 5
+    },
+    {
+     "id": "ns",
+     "branch": null,
+     "en": "Neurosurgery",
+     "ar": "جراحة الأعصاب",
+     "original": "Neurosurgery",
+     "page": 5,
+     "rows": [
+      {
+       "id": "sur.ns.p5-01",
+       "no": null,
+       "page": 5,
+       "original": "CNS trauma/intracranial bleeding/GCS calculation",
+       "en": "CNS trauma / intracranial bleeding / GCS calculation",
+       "ar": "رضوض الجهاز العصبي المركزي ونزف القحف وحساب مقياس غلاسكو"
+      },
+      {
+       "id": "sur.ns.p5-02",
+       "no": null,
+       "page": 5,
+       "original": "Hydrocephalus/Spina bifida",
+       "en": "Hydrocephalus / Spina bifida",
+       "ar": "استسقاء الدماغ والسنسنة المشقوقة"
+      },
+      {
+       "id": "sur.ns.p5-03",
+       "no": null,
+       "page": 5,
+       "original": "CNS infections/ CNS tumors",
+       "en": "CNS infections / CNS tumors",
+       "ar": "عدوى الجهاز العصبي المركزي وأورامه"
+      }
+     ],
+     "shared": true,
+     "percent": 3,
+     "totalPage": 5
+    },
+    {
+     "id": "anes",
+     "branch": null,
+     "en": "Anesthesia",
+     "ar": "التخدير",
+     "original": "Anesthesia",
+     "page": 5,
+     "rows": [
+      {
+       "id": "sur.anes.p5-01",
+       "no": null,
+       "page": 5,
+       "original": "Anesthesia (Types/Indications/ Complications)",
+       "en": "Anesthesia (Types / Indications / Complications)",
+       "ar": "أنواع التخدير ودواعيه ومضاعفاته",
+       "percent": 1
+      },
+      {
+       "id": "sur.anes.p5-02",
+       "no": null,
+       "page": 5,
+       "original": "Principles of critical care in surgical patients",
+       "en": "Principles of critical care in surgical patients",
+       "ar": "مبادئ العناية الحرجة لمرضى الجراحة",
+       "percent": 1
+      }
+     ],
+     "shared": false,
+     "percent": 2,
+     "totalPage": 5
+    },
+    {
+     "id": "plastic",
+     "branch": null,
+     "en": "Plastic and Reconstructive Surgery",
+     "ar": "الجراحة التجميلية والترميمية",
+     "original": "Plastic and Reconstructive Surgery",
+     "page": 5,
+     "rows": [
+      {
+       "id": "sur.plastic.p5-01",
+       "no": null,
+       "page": 5,
+       "original": "Burns and skin grafts",
+       "en": "Burns and skin grafts",
+       "ar": "الحروق وترقيع الجلد",
+       "percent": 1
+      },
+      {
+       "id": "sur.plastic.p5-02",
+       "no": null,
+       "page": 5,
+       "original": "Benign and malignant skin lesions/Bed sores/Cleft lip and palate",
+       "en": "Benign and malignant skin lesions / Bed sores / Cleft lip and palate",
+       "ar": "آفات الجلد الحميدة والخبيثة وقرح الفراش وشق الشفة والحنك",
+       "percent": 1
+      }
+     ],
+     "shared": false,
+     "percent": 2,
+     "totalPage": 5
+    },
+    {
+     "id": "ent",
+     "branch": null,
+     "en": "ENT",
+     "ar": "الأنف والأذن والحنجرة",
+     "original": "ENT",
+     "page": 5,
+     "rows": [
+      {
+       "id": "sur.ent.p5-01",
+       "no": null,
+       "page": 5,
+       "original": "ENT infections (or) ENT emergencies and traumas",
+       "en": "ENT infections (or) ENT emergencies and traumas",
+       "ar": "التهابات أو طوارئ وإصابات الأنف والأذن والحنجرة",
+       "percent": 1
+      },
+      {
+       "id": "sur.ent.p5-02",
+       "no": null,
+       "page": 5,
+       "original": "Audiology",
+       "en": "Audiology",
+       "ar": "علم السمع",
+       "percent": 1
+      }
+     ],
+     "shared": false,
+     "percent": 2,
+     "totalPage": 5
+    },
+    {
+     "id": "eye",
+     "branch": null,
+     "en": "Ophthalmology",
+     "ar": "العيون",
+     "original": "Opthalmology",
+     "page": 5,
+     "rows": [
+      {
+       "id": "sur.eye.p5-01",
+       "no": null,
+       "page": 5,
+       "original": "Painful/Red eye disorders",
+       "en": "Painful / Red eye disorders",
+       "ar": "ألم العين واحمرارها"
+      },
+      {
+       "id": "sur.eye.p5-02",
+       "no": null,
+       "page": 5,
+       "original": "Deterioration of visual acuity/Blurred vision",
+       "en": "Deterioration of visual acuity / Blurred vision",
+       "ar": "تدهور حدة البصر وتشوش الرؤية"
+      }
+     ],
+     "shared": true,
+     "percent": 1,
+     "totalPage": 5
+    }
+   ]
+  },
+  {
+   "id": "ped",
+   "en": "Pediatrics",
+   "ar": "الأطفال",
+   "source": "Pediatrics BluePrint 2025.pdf",
+   "pages": 2,
+   "printed": null,
+   "examItems": 100,
+   "branches": [],
+   "groups": [
+    {
+     "id": "hem",
+     "branch": null,
+     "en": "Hematology",
+     "ar": "أمراض الدم",
+     "original": "Hematology",
+     "page": 1,
+     "rows": [
+      {
+       "id": "ped.hem.1",
+       "no": 1,
+       "page": 1,
+       "original": "Anemias (IDA, G6PD enzyme deficiency, Thalassemia, Hereditary Spherocytosis, Sickle cell anemia)",
+       "en": "Anemias (IDA, G6PD enzyme deficiency, Thalassemia, Hereditary Spherocytosis, Sickle cell anemia)",
+       "ar": "فقر الدم بعوز الحديد والفوال والثلاسيميا وتكور الكريات الوراثي والمنجلي",
+       "questions": [
+        5,
+        5
+       ],
+       "printedQuestions": 5
+      },
+      {
+       "id": "ped.hem.2",
+       "no": 2,
+       "page": 1,
+       "original": "Bleeding tendencies (ITP, Hemophilia and Von Willebrand disease)",
+       "en": "Bleeding tendencies (ITP, Hemophilia and Von Willebrand disease)",
+       "ar": "النزف ونقص الصفيحات المناعي والناعور وداء فون ويلبراند",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      },
+      {
+       "id": "ped.hem.3",
+       "no": 3,
+       "page": 1,
+       "original": "Leukemias and bone marrow failure (aplastic anemia)",
+       "en": "Leukemias and bone marrow failure (aplastic anemia)",
+       "ar": "ابيضاض الدم وفشل النخاع وفقر الدم اللاتنسجي",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      }
+     ],
+     "shared": false,
+     "percent": 8,
+     "totalPage": 1,
+     "totalQuestions": 8
+    },
+    {
+     "id": "neo",
+     "branch": null,
+     "en": "Neonatology",
+     "ar": "حديثو الولادة",
+     "original": "Neonatology",
+     "page": 1,
+     "rows": [
+      {
+       "id": "ped.neo.1",
+       "no": 1,
+       "page": 1,
+       "original": "Neonatal care and APGAR score assessment",
+       "en": "Neonatal care and APGAR score assessment",
+       "ar": "رعاية الوليد وتقييم أبغار",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.neo.2",
+       "no": 2,
+       "page": 1,
+       "original": "Neonatal jaundice",
+       "en": "Neonatal jaundice",
+       "ar": "يرقان الوليد",
+       "questions": [
+        3,
+        3
+       ],
+       "printedQuestions": 3
+      },
+      {
+       "id": "ped.neo.3",
+       "no": 3,
+       "page": 1,
+       "original": "Prematurity and RDS",
+       "en": "Prematurity and RDS",
+       "ar": "الخداج ومتلازمة الضائقة التنفسية",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      },
+      {
+       "id": "ped.neo.4",
+       "no": 4,
+       "page": 1,
+       "original": "Neonatal sepsis",
+       "en": "Neonatal sepsis",
+       "ar": "إنتان الوليد",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.neo.5",
+       "no": 5,
+       "page": 1,
+       "original": "Birth injury",
+       "en": "Birth injury",
+       "ar": "إصابات الولادة",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.neo.6",
+       "no": 6,
+       "page": 1,
+       "original": "Neonatal convulsion",
+       "en": "Neonatal convulsion",
+       "ar": "اختلاجات الوليد",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.neo.7",
+       "no": 7,
+       "page": 1,
+       "original": "TORCH infection",
+       "en": "TORCH infection",
+       "ar": "عدوى تورش الخلقية",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      }
+     ],
+     "shared": false,
+     "percent": 10,
+     "totalPage": 1,
+     "totalQuestions": 10
+    },
+    {
+     "id": "git",
+     "branch": null,
+     "en": "GIT",
+     "ar": "الجهاز الهضمي",
+     "original": "GIT",
+     "page": 1,
+     "rows": [
+      {
+       "id": "ped.git.1",
+       "no": 1,
+       "page": 1,
+       "original": "Infant feeding",
+       "en": "Infant feeding",
+       "ar": "تغذية الرضع",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      },
+      {
+       "id": "ped.git.2",
+       "no": 2,
+       "page": 1,
+       "original": "Acute diarrhea (bloody and non-bloody GE)",
+       "en": "Acute diarrhea (bloody and non-bloody GE)",
+       "ar": "الإسهال الحاد والتهاب المعدة والأمعاء الدموي وغير الدموي",
+       "questions": [
+        3,
+        3
+       ],
+       "printedQuestions": 3
+      },
+      {
+       "id": "ped.git.3",
+       "no": 3,
+       "page": 1,
+       "original": "Dehydration and ORS",
+       "en": "Dehydration and ORS",
+       "ar": "الجفاف ومحلول الإماهة الفموي",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      },
+      {
+       "id": "ped.git.4",
+       "no": 4,
+       "page": 1,
+       "original": "Persistent and chronic diarrhea (Celiac, postinfectious GE, toddlers’ diarrhea)",
+       "en": "Persistent and chronic diarrhea (Celiac, postinfectious GE, toddlers’ diarrhea)",
+       "ar": "الإسهال المستمر والمزمن والداء البطني وما بعد العدوى وإسهال الدارجين",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      },
+      {
+       "id": "ped.git.5",
+       "no": 5,
+       "page": 1,
+       "original": "Malnutrition/Failure to thrive",
+       "en": "Malnutrition / Failure to thrive",
+       "ar": "سوء التغذية وفشل النمو",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      },
+      {
+       "id": "ped.git.6",
+       "no": 6,
+       "page": 1,
+       "original": "Acute hepatitis and fulminant hepatic failure",
+       "en": "Acute hepatitis and fulminant hepatic failure",
+       "ar": "التهاب الكبد الحاد والفشل الكبدي الخاطف",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.git.7",
+       "no": 7,
+       "page": 1,
+       "original": "Chronic liver disease",
+       "en": "Chronic liver disease",
+       "ar": "مرض الكبد المزمن",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      }
+     ],
+     "shared": false,
+     "percent": 13,
+     "totalPage": 1,
+     "totalQuestions": 13
+    },
+    {
+     "id": "cvs",
+     "branch": null,
+     "en": "CVS",
+     "ar": "القلب والأوعية",
+     "original": "CVS",
+     "page": 1,
+     "rows": [
+      {
+       "id": "ped.cvs.1",
+       "no": 1,
+       "page": 1,
+       "original": "Cyanotic Congenital heart disease (TOF, TGA)",
+       "en": "Cyanotic Congenital heart disease (TOF, TGA)",
+       "ar": "أمراض القلب الخلقية المزرقة ورباعية فالو وتبدل الشرايين الكبيرة",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      },
+      {
+       "id": "ped.cvs.2",
+       "no": 2,
+       "page": 1,
+       "original": "Acyanotic Congenital heart disease CHD (VSD, ASD, PDA)",
+       "en": "Acyanotic Congenital heart disease CHD (VSD, ASD, PDA)",
+       "ar": "أمراض القلب الخلقية غير المزرقة وعيوب الحاجز والقناة الشريانية",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      },
+      {
+       "id": "ped.cvs.3",
+       "no": 3,
+       "page": 1,
+       "original": "Acquired heart diseases (Rheumatic heart disease, Infective endocarditis)",
+       "en": "Acquired heart diseases (Rheumatic heart disease, Infective endocarditis)",
+       "ar": "أمراض القلب المكتسبة والروماتيزمية والتهاب الشغاف",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      },
+      {
+       "id": "ped.cvs.4",
+       "no": 4,
+       "page": 1,
+       "original": "Heart failure",
+       "en": "Heart failure",
+       "ar": "فشل القلب",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      }
+     ],
+     "shared": false,
+     "percent": 7,
+     "totalPage": 1,
+     "totalQuestions": 7
+    },
+    {
+     "id": "resp",
+     "branch": null,
+     "en": "Respiratory system",
+     "ar": "الجهاز التنفسي",
+     "original": "Respiratory system",
+     "page": 1,
+     "rows": [
+      {
+       "id": "ped.resp.1",
+       "no": 1,
+       "page": 1,
+       "original": "Asthma",
+       "en": "Asthma",
+       "ar": "الربو",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      },
+      {
+       "id": "ped.resp.2",
+       "no": 2,
+       "page": 1,
+       "original": "Bronchiolitis",
+       "en": "Bronchiolitis",
+       "ar": "التهاب القصيبات",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.resp.3",
+       "no": 3,
+       "page": 1,
+       "original": "Pneumonia",
+       "en": "Pneumonia",
+       "ar": "ذات الرئة",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      },
+      {
+       "id": "ped.resp.4",
+       "no": 4,
+       "page": 1,
+       "original": "URTI (croups and epiglottitis)",
+       "en": "URTI (croups and epiglottitis)",
+       "ar": "عدوى التنفس العلوي والخانوق والتهاب لسان المزمار",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      },
+      {
+       "id": "ped.resp.5",
+       "no": 5,
+       "page": 1,
+       "original": "Recurrent RTI (including cystic fibrosis and bronchiectasis)",
+       "en": "Recurrent RTI (including cystic fibrosis and bronchiectasis)",
+       "ar": "العدوى التنفسية المتكررة والتليف الكيسي وتوسع القصبات",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      }
+     ],
+     "shared": false,
+     "percent": 9,
+     "totalPage": 1,
+     "totalQuestions": 9
+    },
+    {
+     "id": "id",
+     "branch": null,
+     "en": "Infectious disease",
+     "ar": "الأمراض الانتقالية",
+     "original": "Infectious disease",
+     "page": 1,
+     "rows": [
+      {
+       "id": "ped.id.1",
+       "no": 1,
+       "page": 1,
+       "original": "Tuberculosis",
+       "en": "Tuberculosis",
+       "ar": "السل",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.id.2",
+       "no": 2,
+       "page": 1,
+       "original": "Exanthema (scarlet fever, measles, mumps, rubella, erythema infectiosum, roseola infantum)",
+       "en": "Exanthema (scarlet fever, measles, mumps, rubella, erythema infectiosum, roseola infantum)",
+       "ar": "الطفح والحمى القرمزية والحصبة والنكاف والحصبة الألمانية والحمامى العدوائية والوردية",
+       "questions": [
+        5,
+        5
+       ],
+       "printedQuestions": 5
+      },
+      {
+       "id": "ped.id.3",
+       "no": 3,
+       "page": 1,
+       "original": "Diphtheria",
+       "en": "Diphtheria",
+       "ar": "الخناق الدفتيريا",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.id.4",
+       "no": 4,
+       "page": 1,
+       "original": "Pertussis",
+       "en": "Pertussis",
+       "ar": "السعال الديكي",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.id.5",
+       "no": 5,
+       "page": 2,
+       "original": "Tetanus",
+       "en": "Tetanus",
+       "ar": "الكزاز",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.id.6",
+       "no": 6,
+       "page": 2,
+       "original": "Kala azar",
+       "en": "Kala azar",
+       "ar": "الليشمانيا الحشوية كالا آزار",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.id.7",
+       "no": 7,
+       "page": 2,
+       "original": "Varicella",
+       "en": "Varicella",
+       "ar": "جدري الماء",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.id.8",
+       "no": 8,
+       "page": 2,
+       "original": "Infectious Mononucleosis",
+       "en": "Infectious Mononucleosis",
+       "ar": "كثرة الوحيدات العدوائية",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.id.9",
+       "no": 9,
+       "page": 2,
+       "original": "Pyrexia of Unknown Origin",
+       "en": "Pyrexia of Unknown Origin",
+       "ar": "الحمى مجهولة المنشأ",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      }
+     ],
+     "shared": false,
+     "percent": 13,
+     "totalPage": 1,
+     "totalQuestions": 13
+    },
+    {
+     "id": "renal",
+     "branch": null,
+     "en": "Nephrology",
+     "ar": "الكلى",
+     "original": "Nephrology",
+     "page": 2,
+     "rows": [
+      {
+       "id": "ped.renal.1",
+       "no": 1,
+       "page": 2,
+       "original": "Urinary tract infection",
+       "en": "Urinary tract infection",
+       "ar": "التهاب المسالك البولية",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.renal.2",
+       "no": 2,
+       "page": 2,
+       "original": "Acute Renal failure",
+       "en": "Acute Renal failure",
+       "ar": "الفشل الكلوي الحاد",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      },
+      {
+       "id": "ped.renal.3",
+       "no": 3,
+       "page": 2,
+       "original": "Nephrotic syndrome",
+       "en": "Nephrotic syndrome",
+       "ar": "المتلازمة النفروزية",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      },
+      {
+       "id": "ped.renal.4",
+       "no": 4,
+       "page": 2,
+       "original": "Glomerulonephritis and hypertension in children",
+       "en": "Glomerulonephritis and hypertension in children",
+       "ar": "التهاب كبيبات الكلى وارتفاع الضغط عند الأطفال",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      },
+      {
+       "id": "ped.renal.5",
+       "no": 5,
+       "page": 2,
+       "original": "Hematuria and Hemolytic Uremic syndrome",
+       "en": "Hematuria and Hemolytic Uremic syndrome",
+       "ar": "البيلة الدموية ومتلازمة انحلال الدم اليوريمية",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      }
+     ],
+     "shared": false,
+     "percent": 8,
+     "totalPage": 2,
+     "totalQuestions": 8
+    },
+    {
+     "id": "cns",
+     "branch": null,
+     "en": "CNS",
+     "ar": "الجهاز العصبي المركزي",
+     "original": "CNS",
+     "page": 2,
+     "rows": [
+      {
+       "id": "ped.cns.1",
+       "no": 1,
+       "page": 2,
+       "original": "CNS infections (meningitis, encephalitis)",
+       "en": "CNS infections (meningitis, encephalitis)",
+       "ar": "عدوى الجهاز العصبي المركزي والتهاب السحايا والدماغ",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      },
+      {
+       "id": "ped.cns.2",
+       "no": 2,
+       "page": 2,
+       "original": "Acute paralysis",
+       "en": "Acute paralysis",
+       "ar": "الشلل الحاد",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.cns.3",
+       "no": 3,
+       "page": 2,
+       "original": "Epilepsy/ seizures and seizure mimics",
+       "en": "Epilepsy / seizures and seizure mimics",
+       "ar": "الصرع والاختلاجات وما يشابهها",
+       "questions": [
+        3,
+        3
+       ],
+       "printedQuestions": 3
+      },
+      {
+       "id": "ped.cns.4",
+       "no": 4,
+       "page": 2,
+       "original": "Cerebral palsy",
+       "en": "Cerebral palsy",
+       "ar": "الشلل الدماغي",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      }
+     ],
+     "shared": false,
+     "percent": 7,
+     "totalPage": 2,
+     "totalQuestions": 7
+    },
+    {
+     "id": "end",
+     "branch": null,
+     "en": "Endocrine",
+     "ar": "الغدد الصم",
+     "original": "Endocrine",
+     "page": 2,
+     "rows": [
+      {
+       "id": "ped.end.1",
+       "no": 1,
+       "page": 2,
+       "original": "Rickets and parathyroid disease",
+       "en": "Rickets and parathyroid disease",
+       "ar": "الكساح وأمراض جارات الدرق",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      },
+      {
+       "id": "ped.end.2",
+       "no": 2,
+       "page": 2,
+       "original": "Diabetes Mellitus",
+       "en": "Diabetes Mellitus",
+       "ar": "داء السكري",
+       "questions": [
+        3,
+        3
+       ],
+       "printedQuestions": 3
+      },
+      {
+       "id": "ped.end.3",
+       "no": 3,
+       "page": 2,
+       "original": "Thyroid disease (hypothyroidism, hyperthyroidism)",
+       "en": "Thyroid disease (hypothyroidism, hyperthyroidism)",
+       "ar": "قصور الدرقية وفرط نشاطها",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.end.4",
+       "no": 4,
+       "page": 2,
+       "original": "Short stature",
+       "en": "Short stature",
+       "ar": "قصر القامة",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      }
+     ],
+     "shared": false,
+     "percent": 8,
+     "totalPage": 2,
+     "totalQuestions": 8
+    },
+    {
+     "id": "gen",
+     "branch": null,
+     "en": "Genetics",
+     "ar": "الوراثة",
+     "original": "Genetics",
+     "page": 2,
+     "rows": [
+      {
+       "id": "ped.gen.1",
+       "no": 1,
+       "page": 2,
+       "original": "Down and Turner syndromes",
+       "en": "Down and Turner syndromes",
+       "ar": "متلازمتا داون وتيرنر",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.gen.2",
+       "no": 2,
+       "page": 2,
+       "original": "Types of inheritance",
+       "en": "Types of inheritance",
+       "ar": "أنماط الوراثة",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      }
+     ],
+     "shared": false,
+     "percent": 2,
+     "totalPage": 2,
+     "totalQuestions": 2
+    },
+    {
+     "id": "rheum",
+     "branch": null,
+     "en": "Rheumatology",
+     "ar": "الروماتيزم",
+     "original": "Rheumatology",
+     "page": 2,
+     "rows": [
+      {
+       "id": "ped.rheum.1",
+       "no": 1,
+       "page": 2,
+       "original": "Vasculitis (Henoch-Schoenlein purpura and Kawasaki)",
+       "en": "Vasculitis (Henoch-Schoenlein purpura and Kawasaki)",
+       "ar": "التهاب الأوعية وفرفرية هينوخ شونلاين وكاواساكي",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.rheum.2",
+       "no": 2,
+       "page": 2,
+       "original": "Connective tissue disease (Juvenile Rheumatoid arthritis and SLE)",
+       "en": "Connective tissue disease (Juvenile Rheumatoid arthritis and SLE)",
+       "ar": "أمراض النسيج الضام والتهاب المفاصل الروماتويدي اليفعي والذئبة",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      }
+     ],
+     "shared": false,
+     "percent": 2,
+     "totalPage": 2,
+     "totalQuestions": 2
+    },
+    {
+     "id": "imm",
+     "branch": null,
+     "en": "Immunization",
+     "ar": "اللقاحات",
+     "original": "Immunization",
+     "page": 2,
+     "rows": [
+      {
+       "id": "ped.imm.1",
+       "no": 1,
+       "page": 2,
+       "original": "Vaccination Schedule",
+       "en": "Vaccination Schedule",
+       "ar": "جدول اللقاحات",
+       "questions": [
+        2,
+        2
+       ],
+       "printedQuestions": 2
+      },
+      {
+       "id": "ped.imm.2",
+       "no": 2,
+       "page": 2,
+       "original": "Side effect of vaccine",
+       "en": "Side effect of vaccine",
+       "ar": "الآثار الجانبية للقاح",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      }
+     ],
+     "shared": false,
+     "percent": 3,
+     "totalPage": 2,
+     "totalQuestions": 3
+    },
+    {
+     "id": "growth",
+     "branch": null,
+     "en": "Growth and development",
+     "ar": "النمو والتطور",
+     "original": "Growth and development",
+     "page": 2,
+     "rows": [
+      {
+       "id": "ped.growth.p2-01",
+       "no": null,
+       "page": 2,
+       "original": "Growth and development",
+       "en": "Growth and development",
+       "ar": "النمو والتطور",
+       "questions": [
+        3,
+        3
+       ],
+       "printedQuestions": 3
+      }
+     ],
+     "shared": false,
+     "percent": 3,
+     "totalPage": 2,
+     "totalQuestions": 3
+    },
+    {
+     "id": "other",
+     "branch": null,
+     "en": "Others",
+     "ar": "أخرى",
+     "original": "Others",
+     "page": 2,
+     "rows": [
+      {
+       "id": "ped.other.p2-01",
+       "no": null,
+       "page": 2,
+       "original": "Pediatric emergencies: (cardio-pulmonary arrest, Anaphylaxis, Status epilepticus, foreign body inhalation, shock, hyper cyanotic spells, sepsis)",
+       "en": "Pediatric emergencies: (cardio-pulmonary arrest, Anaphylaxis, Status epilepticus, foreign body inhalation, shock, hyper cyanotic spells, sepsis)",
+       "ar": "طوارئ الأطفال وتوقف القلب والتنفس والتأق والحالة الصرعية واستنشاق الأجسام الغريبة والصدمة ونوبات الزرقة والإنتان",
+       "questions": [
+        3,
+        3
+       ],
+       "printedQuestions": 3
+      },
+      {
+       "id": "ped.other.p2-02",
+       "no": null,
+       "page": 2,
+       "original": "Poisoning (Kerosine, corrosives, button batteries, aspirin, iron, paracetamol and organophosphorus)",
+       "en": "Poisoning (Kerosene, corrosives, button batteries, aspirin, iron, paracetamol and organophosphorus)",
+       "ar": "التسمم بالنفط الأبيض والمواد الكاوية والبطاريات القرصية والأسبرين والحديد والباراسيتامول والفوسفات العضوية",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.other.p2-03",
+       "no": null,
+       "page": 2,
+       "original": "Child abuse",
+       "en": "Child abuse",
+       "ar": "إساءة معاملة الأطفال",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.other.p2-04",
+       "no": null,
+       "page": 2,
+       "original": "Autism",
+       "en": "Autism",
+       "ar": "التوحد",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      },
+      {
+       "id": "ped.other.p2-05",
+       "no": null,
+       "page": 2,
+       "original": "Immunodeficiency",
+       "en": "Immunodeficiency",
+       "ar": "نقص المناعة",
+       "questions": [
+        1,
+        1
+       ],
+       "printedQuestions": 1
+      }
+     ],
+     "shared": false,
+     "percent": 7,
+     "totalPage": 2,
+     "totalQuestions": 7
+    }
+   ]
+  },
+  {
+   "id": "ob",
+   "en": "Obstetrics & Gynecology",
+   "ar": "النسائية والتوليد",
+   "source": "GynecologyObstetrics BluePrint 2025.pdf",
+   "pages": 3,
+   "printed": "5-3-2025",
+   "examItems": null,
+   "branches": [
+    {
+     "id": "obs",
+     "en": "Obstetrics",
+     "ar": "التوليد",
+     "percent": 50,
+     "page": 1,
+     "original": "OBSTEYRICS"
+    },
+    {
+     "id": "gyn",
+     "en": "Gynecology",
+     "ar": "النسائية",
+     "percent": 50,
+     "page": 2,
+     "original": "GYNECOLOGY"
+    }
+   ],
+   "groups": [
+    {
+     "id": "normal",
+     "branch": "obs",
+     "en": "Basic sign and normal pregnancy",
+     "ar": "أساسيات الحمل الطبيعي",
+     "original": "Basic sign and normal pregnancy",
+     "page": 1,
+     "rows": [
+      {
+       "id": "ob.normal.1",
+       "no": 1,
+       "page": 1,
+       "original": "physiological changes in pregnancy",
+       "en": "Physiological changes in pregnancy",
+       "ar": "التغيرات الفسيولوجية في الحمل",
+       "percent": 1
+      },
+      {
+       "id": "ob.normal.2",
+       "no": 2,
+       "page": 1,
+       "original": "Anatomy and embryology",
+       "en": "Anatomy and embryology",
+       "ar": "التشريح وعلم الأجنة",
+       "percent": 1
+      }
+     ],
+     "shared": false,
+     "percent": 2,
+     "totalPage": 1
+    },
+    {
+     "id": "maternal",
+     "branch": "obs",
+     "en": "Maternal medicine",
+     "ar": "طب الأم",
+     "original": "Maternal medicine",
+     "page": 1,
+     "rows": [
+      {
+       "id": "ob.maternal.1",
+       "no": 1,
+       "page": 1,
+       "original": "D.M.in pregnancy",
+       "en": "Diabetes mellitus in pregnancy",
+       "ar": "السكري في الحمل",
+       "percent": 3
+      },
+      {
+       "id": "ob.maternal.2",
+       "no": 2,
+       "page": 1,
+       "original": "hypertensive disorder in pregnancy",
+       "en": "Hypertensive disorder in pregnancy",
+       "ar": "اضطرابات ضغط الدم في الحمل",
+       "percent": 4
+      },
+      {
+       "id": "ob.maternal.3",
+       "no": 3,
+       "page": 1,
+       "original": "kidney disease and UTI in pregnancy",
+       "en": "Kidney disease and UTI in pregnancy",
+       "ar": "أمراض الكلى والتهاب المسالك في الحمل",
+       "percent": 3
+      },
+      {
+       "id": "ob.maternal.4",
+       "no": 4,
+       "page": 1,
+       "original": "Heart disease in pregnancy",
+       "en": "Heart disease in pregnancy",
+       "ar": "أمراض القلب في الحمل",
+       "percent": 1
+      },
+      {
+       "id": "ob.maternal.5",
+       "no": 5,
+       "page": 1,
+       "original": "GIT problem in pregnancy",
+       "en": "GIT problem in pregnancy",
+       "ar": "مشكلات الجهاز الهضمي في الحمل",
+       "percent": 1
+      },
+      {
+       "id": "ob.maternal.6",
+       "no": 6,
+       "page": 1,
+       "original": "Bleeding disorder in pregnancy",
+       "en": "Bleeding disorder in pregnancy",
+       "ar": "اضطرابات النزف في الحمل",
+       "percent": 2
+      },
+      {
+       "id": "ob.maternal.7",
+       "no": 7,
+       "page": 1,
+       "original": "Coagulation disorder in pregnancy",
+       "en": "Coagulation disorder in pregnancy",
+       "ar": "اضطرابات التخثر في الحمل",
+       "percent": 2
+      },
+      {
+       "id": "ob.maternal.8",
+       "no": 8,
+       "page": 1,
+       "original": "Anemia in pregnancy",
+       "en": "Anemia in pregnancy",
+       "ar": "فقر الدم في الحمل",
+       "percent": 3
+      }
+     ],
+     "shared": false,
+     "percent": 19,
+     "totalPage": 1
+    },
+    {
+     "id": "fetal",
+     "branch": "obs",
+     "en": "Foetal Medicine",
+     "ar": "طب الجنين",
+     "original": "Foetal Medicine",
+     "page": 1,
+     "rows": [
+      {
+       "id": "ob.fetal.1",
+       "no": 1,
+       "page": 1,
+       "original": "Rh isoimmunisation",
+       "en": "Rh isoimmunisation",
+       "ar": "التمنيع الإسوي لعامل ريسوس",
+       "percent": 2
+      },
+      {
+       "id": "ob.fetal.2",
+       "no": 2,
+       "page": 1,
+       "original": "Congenital & Chromosomal abnormality.",
+       "en": "Congenital & Chromosomal abnormality.",
+       "ar": "التشوهات الخلقية والصبغية",
+       "percent": 1
+      },
+      {
+       "id": "ob.fetal.3",
+       "no": 3,
+       "page": 1,
+       "original": "intrauterine infection",
+       "en": "Intrauterine infection",
+       "ar": "العدوى داخل الرحم",
+       "percent": 2
+      },
+      {
+       "id": "ob.fetal.4",
+       "no": 4,
+       "page": 1,
+       "original": "IUGR & IUFD",
+       "en": "Intrauterine growth restriction & fetal death (IUGR & IUFD)",
+       "ar": "تقييد نمو الجنين ووفاته داخل الرحم",
+       "percent": 2
+      }
+     ],
+     "shared": false,
+     "percent": 7,
+     "totalPage": 1
+    },
+    {
+     "id": "birth",
+     "branch": "obs",
+     "en": "Birth & labour",
+     "ar": "المخاض والولادة",
+     "original": "Birth & labour",
+     "page": 1,
+     "rows": [
+      {
+       "id": "ob.birth.1",
+       "no": 1,
+       "page": 1,
+       "original": "Labor",
+       "en": "Labor",
+       "ar": "المخاض",
+       "percent": 4
+      },
+      {
+       "id": "ob.birth.2",
+       "no": 2,
+       "page": 1,
+       "original": "Abnormal labor",
+       "en": "Abnormal labor",
+       "ar": "المخاض غير الطبيعي",
+       "percent": 2
+      },
+      {
+       "id": "ob.birth.3",
+       "no": 3,
+       "page": 1,
+       "original": "APH",
+       "en": "Antepartum hemorrhage (APH)",
+       "ar": "نزف ما قبل الولادة",
+       "percent": 4
+      },
+      {
+       "id": "ob.birth.4",
+       "no": 4,
+       "page": 1,
+       "original": "PPH",
+       "en": "Postpartum hemorrhage (PPH)",
+       "ar": "نزف ما بعد الولادة",
+       "percent": 2
+      },
+      {
+       "id": "ob.birth.5",
+       "no": 5,
+       "page": 1,
+       "original": "Malpresentation",
+       "en": "Malpresentation",
+       "ar": "المجيء المعيب",
+       "percent": 1
+      },
+      {
+       "id": "ob.birth.6",
+       "no": 6,
+       "page": 1,
+       "original": "Breech",
+       "en": "Breech",
+       "ar": "المجيء المقعدي",
+       "percent": 2
+      },
+      {
+       "id": "ob.birth.7",
+       "no": 7,
+       "page": 1,
+       "original": "Multiple pregnancy",
+       "en": "Multiple pregnancy",
+       "ar": "الحمل المتعدد",
+       "percent": 1
+      },
+      {
+       "id": "ob.birth.8",
+       "no": 8,
+       "page": 1,
+       "original": "Fetal heart monitoring",
+       "en": "Fetal heart monitoring",
+       "ar": "مراقبة نبض الجنين",
+       "percent": 1
+      },
+      {
+       "id": "ob.birth.9",
+       "no": 9,
+       "page": 2,
+       "original": "Induction of labour",
+       "en": "Induction of labour",
+       "ar": "تحريض المخاض",
+       "percent": 1
+      },
+      {
+       "id": "ob.birth.10",
+       "no": 10,
+       "page": 2,
+       "original": "Preterm labour &Prom",
+       "en": "Preterm labour & prelabour rupture of membranes (PROM)",
+       "ar": "المخاض المبكر وتمزق الأغشية قبل المخاض",
+       "percent": 1
+      },
+      {
+       "id": "ob.birth.11",
+       "no": 11,
+       "page": 2,
+       "original": "Prolong pregnancy",
+       "en": "Prolonged pregnancy",
+       "ar": "الحمل المديد",
+       "percent": 1
+      }
+     ],
+     "shared": false,
+     "percent": 20,
+     "totalPage": 1
+    },
+    {
+     "id": "post",
+     "branch": "obs",
+     "en": "Postnatal care",
+     "ar": "الرعاية بعد الولادة",
+     "original": "Postnatal care",
+     "page": 2,
+     "rows": [
+      {
+       "id": "ob.post.1",
+       "no": 1,
+       "page": 2,
+       "original": "Puerperium",
+       "en": "Puerperium",
+       "ar": "النفاس",
+       "percent": 1
+      },
+      {
+       "id": "ob.post.2",
+       "no": 2,
+       "page": 2,
+       "original": "Neonatal care",
+       "en": "Neonatal care",
+       "ar": "رعاية الوليد",
+       "percent": 1
+      }
+     ],
+     "shared": false,
+     "percent": 2,
+     "totalPage": 2
+    },
+    {
+     "id": "basic",
+     "branch": "gyn",
+     "en": "Basic science",
+     "ar": "العلوم الأساسية",
+     "original": "Basic science",
+     "page": 2,
+     "rows": [
+      {
+       "id": "ob.basic.1",
+       "no": 1,
+       "page": 2,
+       "original": "Physiology of female reproductive tract& menstrual cycle",
+       "en": "Physiology of female reproductive tract & menstrual cycle",
+       "ar": "فسيولوجيا الجهاز التناسلي الأنثوي والدورة الشهرية",
+       "percent": 1
+      },
+      {
+       "id": "ob.basic.2",
+       "no": 2,
+       "page": 2,
+       "original": "Anatomy",
+       "en": "Anatomy",
+       "ar": "التشريح",
+       "percent": 1
+      }
+     ],
+     "shared": false,
+     "percent": 2,
+     "totalPage": 2
+    },
+    {
+     "id": "intersex",
+     "branch": "gyn",
+     "en": "Intersex and primary amenorrhea",
+     "ar": "اختلافات التطور الجنسي وانقطاع الطمث الأولي",
+     "original": "Intersix and primary Amenorrhea",
+     "page": 2,
+     "rows": [
+      {
+       "id": "ob.intersex.1",
+       "no": 1,
+       "page": 2,
+       "original": "Intersix",
+       "en": "Intersex",
+       "ar": "اختلافات التطور الجنسي",
+       "percent": 2,
+       "flag": "typo"
+      },
+      {
+       "id": "ob.intersex.2",
+       "no": 2,
+       "page": 2,
+       "original": "Genital tract congenital abnormalities",
+       "en": "Genital tract congenital abnormalities",
+       "ar": "تشوهات الجهاز التناسلي الخلقية",
+       "percent": 2
+      },
+      {
+       "id": "ob.intersex.3",
+       "no": 3,
+       "page": 2,
+       "original": "primary amenorrhea",
+       "en": "Primary amenorrhea",
+       "ar": "انقطاع الطمث الأولي",
+       "percent": 2
+      }
+     ],
+     "shared": false,
+     "percent": 6,
+     "totalPage": 2
+    },
+    {
+     "id": "early",
+     "branch": "gyn",
+     "en": "Early pregnancy problem",
+     "ar": "مشكلات الحمل المبكر",
+     "original": "Early pregnancy problem",
+     "page": 2,
+     "rows": [
+      {
+       "id": "ob.early.1",
+       "no": 1,
+       "page": 2,
+       "original": "Ectopic pregnancy",
+       "en": "Ectopic pregnancy",
+       "ar": "الحمل خارج الرحم",
+       "percent": 3
+      },
+      {
+       "id": "ob.early.2",
+       "no": 2,
+       "page": 2,
+       "original": "Miscarriage",
+       "en": "Miscarriage",
+       "ar": "الإجهاض",
+       "percent": 4
+      },
+      {
+       "id": "ob.early.3",
+       "no": 3,
+       "page": 2,
+       "original": "Gestational trophoblastic disease",
+       "en": "Gestational trophoblastic disease",
+       "ar": "مرض الأرومة الغاذية الحملي",
+       "percent": 2
+      }
+     ],
+     "shared": false,
+     "percent": 9,
+     "totalPage": 2
+    },
+    {
+     "id": "menses",
+     "branch": "gyn",
+     "en": "Menstruation",
+     "ar": "الحيض",
+     "original": "Menstruation",
+     "page": 2,
+     "rows": [
+      {
+       "id": "ob.menses.1",
+       "no": 1,
+       "page": 2,
+       "original": "Puberty",
+       "en": "Puberty",
+       "ar": "البلوغ",
+       "percent": 1
+      },
+      {
+       "id": "ob.menses.2",
+       "no": 2,
+       "page": 2,
+       "original": "Abnormal uterine bleeding",
+       "en": "Abnormal uterine bleeding",
+       "ar": "النزف الرحمي غير الطبيعي",
+       "percent": 2
+      },
+      {
+       "id": "ob.menses.3",
+       "no": 3,
+       "page": 2,
+       "original": "Secondary amenorrhea",
+       "en": "Secondary amenorrhea",
+       "ar": "انقطاع الطمث الثانوي",
+       "percent": 1
+      },
+      {
+       "id": "ob.menses.4",
+       "no": 4,
+       "page": 2,
+       "original": "Endometrosis & adenomyosis",
+       "en": "Endometriosis & adenomyosis",
+       "ar": "الانتباذ البطاني الرحمي والعضال الغدي",
+       "percent": 2,
+       "flag": "typo"
+      },
+      {
+       "id": "ob.menses.5",
+       "no": 5,
+       "page": 2,
+       "original": "Contraception",
+       "en": "Contraception",
+       "ar": "منع الحمل",
+       "percent": 2
+      },
+      {
+       "id": "ob.menses.6",
+       "no": 6,
+       "page": 2,
+       "original": "PCOS ,HIRSUTISM &VIRILIZATION",
+       "en": "PCOS, hirsutism & virilization",
+       "ar": "متلازمة تكيس المبايض والشعرانية والاسترجال",
+       "percent": 2
+      },
+      {
+       "id": "ob.menses.7",
+       "no": 7,
+       "page": 2,
+       "original": "Menopause &postmenopausal bleeding",
+       "en": "Menopause & postmenopausal bleeding",
+       "ar": "سن اليأس والنزف بعد انقطاع الطمث",
+       "percent": 2
+      }
+     ],
+     "shared": false,
+     "percent": 12,
+     "totalPage": 2
+    },
+    {
+     "id": "uro",
+     "branch": "gyn",
+     "en": "Urogynecology",
+     "ar": "المسالك البولية النسائية",
+     "original": "Urogynecology",
+     "page": 2,
+     "rows": [
+      {
+       "id": "ob.uro.1",
+       "no": 1,
+       "page": 2,
+       "original": "Urinary incontinence",
+       "en": "Urinary incontinence",
+       "ar": "سلس البول",
+       "percent": 1
+      },
+      {
+       "id": "ob.uro.2",
+       "no": 2,
+       "page": 3,
+       "original": "Pelvic organ prolapse",
+       "en": "Pelvic organ prolapse",
+       "ar": "هبوط أعضاء الحوض",
+       "percent": 1
+      }
+     ],
+     "shared": false,
+     "percent": 2,
+     "totalPage": 2
+    },
+    {
+     "id": "benign",
+     "branch": "gyn",
+     "en": "Benign condition of genital tract",
+     "ar": "الأمراض الحميدة للجهاز التناسلي",
+     "original": "Benign condition of genital tract",
+     "page": 3,
+     "rows": [
+      {
+       "id": "ob.benign.1",
+       "no": 1,
+       "page": 3,
+       "original": "INFECTION IN GYNECOLOGY / GENITAL TRACT INFECTION",
+       "en": "Gynecologic / genital tract infection",
+       "ar": "عدوى الجهاز التناسلي",
+       "percent": 2
+      },
+      {
+       "id": "ob.benign.2",
+       "no": 2,
+       "page": 3,
+       "original": "Fibroid",
+       "en": "Fibroid",
+       "ar": "الورم الليفي",
+       "percent": 2
+      },
+      {
+       "id": "ob.benign.3",
+       "no": 3,
+       "page": 3,
+       "original": "Vulval &Vaginal Benign condition &PREMALIGNANTCONDITION OF VULVA &VAGINA",
+       "en": "Benign & premalignant conditions of the vulva and vagina",
+       "ar": "أمراض الفرج والمهبل الحميدة وما قبل الخبيثة",
+       "percent": 1
+      },
+      {
+       "id": "ob.benign.4",
+       "no": 4,
+       "page": 3,
+       "original": "Precancerous cervical lesion",
+       "en": "Precancerous cervical lesion",
+       "ar": "آفات عنق الرحم قبل السرطانية",
+       "percent": 2
+      },
+      {
+       "id": "ob.benign.5",
+       "no": 5,
+       "page": 3,
+       "original": "Benign ovarian lesion",
+       "en": "Benign ovarian lesion",
+       "ar": "آفات المبيض الحميدة",
+       "percent": 2
+      },
+      {
+       "id": "ob.benign.6",
+       "no": 6,
+       "page": 3,
+       "original": "Endometrial hyperplasia",
+       "en": "Endometrial hyperplasia",
+       "ar": "فرط تنسج بطانة الرحم",
+       "percent": 1
+      }
+     ],
+     "shared": false,
+     "percent": 10,
+     "totalPage": 3
+    },
+    {
+     "id": "cancer",
+     "branch": "gyn",
+     "en": "Malignant condition of Genital tract",
+     "ar": "الأورام الخبيثة للجهاز التناسلي",
+     "original": "Malignant condition of Genital tract",
+     "page": 3,
+     "rows": [
+      {
+       "id": "ob.cancer.1",
+       "no": 1,
+       "page": 3,
+       "original": "Ovarian malignancy",
+       "en": "Ovarian malignancy",
+       "ar": "سرطان المبيض",
+       "percent": 2
+      },
+      {
+       "id": "ob.cancer.2",
+       "no": 2,
+       "page": 3,
+       "original": "Uterine malignancy",
+       "en": "Uterine malignancy",
+       "ar": "سرطان الرحم",
+       "percent": 2
+      },
+      {
+       "id": "ob.cancer.3",
+       "no": 3,
+       "page": 3,
+       "original": "Cervical malignancy",
+       "en": "Cervical malignancy",
+       "ar": "سرطان عنق الرحم",
+       "percent": 2
+      },
+      {
+       "id": "ob.cancer.4",
+       "no": 4,
+       "page": 3,
+       "original": "VULVAL& VAGINAL MALIGNANCY",
+       "en": "Vulval & vaginal malignancy",
+       "ar": "سرطان الفرج والمهبل",
+       "percent": 1
+      }
+     ],
+     "shared": false,
+     "percent": 7,
+     "totalPage": 3
+    },
+    {
+     "id": "fert",
+     "branch": "gyn",
+     "en": "Infertility",
+     "ar": "العقم",
+     "original": "Infertility",
+     "page": 3,
+     "rows": [
+      {
+       "id": "ob.fert.p3-01",
+       "no": null,
+       "page": 3,
+       "original": "Infertility",
+       "en": "Infertility",
+       "ar": "العقم",
+       "percent": 2
+      }
+     ],
+     "shared": false,
+     "percent": 2,
+     "totalPage": 3
+    }
+   ]
+  }
+ ]
+}
