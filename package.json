@@ -1,0 +1,19 @@
+{
+  "name": "med6-blueprint-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build": "node tools/build.js",
+    "test:ui": "node tools/browser-fixture.js",
+    "test:db": "node tests/database.js",
+    "bundle:auth": "node tools/third-party.cjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4",
+    "axe-core": "4.14.1",
+    "@supabase/supabase-js": "2.121.0",
+    "esbuild": "0.28.2"
+  }
+}

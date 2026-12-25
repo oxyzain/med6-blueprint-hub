@@ -1,0 +1,9 @@
+node_modules/
+.env*
+*.pdf
+*.zip
+.DS_Store
+__pycache__/
+dist/__qa/
+
+.openai/
